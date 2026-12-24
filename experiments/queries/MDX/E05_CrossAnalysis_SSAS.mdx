@@ -1,0 +1,20 @@
+-- E05 - Financial profile cross-analysis
+-- Reconstructed query
+
+SELECT
+{
+    [Measures].[Credit Count],
+    [Measures].[Actual Risk],
+    [Measures].[Predicted Risk],
+    [Measures].[Taux Bad Reel],
+    [Measures].[Taux Bad Predit],
+    [Measures].[Probabilite Moyenne]
+} ON COLUMNS,
+
+NON EMPTY
+CrossJoin(
+    [Dim_FinancialProfile].[Checking Status].[Checking Status].Members,
+    [Dim_FinancialProfile].[Credit History].[Credit History].Members
+) ON ROWS
+
+FROM [CreditRisk_Cube];

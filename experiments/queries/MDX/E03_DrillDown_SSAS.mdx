@@ -1,0 +1,22 @@
+﻿-- E03 - Drill-down by age
+-- Reconstructed query
+
+SELECT
+{
+    [Measures].[Credit Count],
+    [Measures].[Actual Risk],
+    [Measures].[Predicted Risk],
+    [Measures].[Taux Bad Reel],
+    [Measures].[Taux Bad Predit]
+} ON COLUMNS,
+
+NON EMPTY
+DrilldownLevel(
+    DrilldownLevel(
+        {
+            [Dim_Client].[Hiérarchie Age].DefaultMember
+        }
+    )
+) ON ROWS
+
+FROM [CreditRisk_Cube];

@@ -1,0 +1,651 @@
+<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="2f1b748b-7066-4be4-8d56-181508c095fa" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>CreditRisk_Cube</ID>
+  <Name>CreditRisk_Cube</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="24" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1416" scrolltop="-297" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="55" x="6112" y="10425" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Client" left="6150" top="14800" logicalid="10" controlid="1" masterid="0" hint1="0" hint2="0" width="3731" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000930e000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Client" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_FinancialProfile" left="12308" top="8114" logicalid="11" controlid="2" masterid="0" hint1="0" hint2="0" width="3995" height="3572" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00009b0f0000f40d0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_FinancialProfile" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Fact_Credit_Risk" left="6124" top="7400" logicalid="12" controlid="3" masterid="0" hint1="0" hint2="0" width="3784" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000c80e000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Fact_Credit_Risk" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Credit" left="5913" top="0" logicalid="13" controlid="4" masterid="0" hint1="0" hint2="0" width="4207" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00006f10000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Credit" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Prediction" left="20" top="7400" logicalid="14" controlid="5" masterid="0" hint1="0" hint2="0" width="3704" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000780e000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Prediction" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3424" top="7301" logicalid="20" controlid="11" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Fact_Prediction]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="3" sourceattachpoint="15" destattachpoint="14" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="3724" y="7700" />
+              <point x="6124" y="7700" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="9608" top="7851" logicalid="21" controlid="12" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Fact_Profile]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="3" sourceattachpoint="14" destattachpoint="17" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="12308" y="8250" />
+              <point x="9908" y="8250" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5967" top="4501" logicalid="22" controlid="13" masterid="0" hint1="0" hint2="0" width="799" height="3199" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Fact_Credit]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="3" sourceattachpoint="1" destattachpoint="0" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="6366" y="5000" />
+              <point x="6366" y="7400" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5966" top="12100" logicalid="23" controlid="14" masterid="0" hint1="0" hint2="0" width="799" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Fact_Client]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="3" sourceattachpoint="0" destattachpoint="1" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="6365" y="14800" />
+              <point x="6365" y="13600" />
+              <point x="6366" y="13600" />
+              <point x="6366" y="12400" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-1416</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-297</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>55</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="9c019ded-2c4c-4dfb-89c5-cb60f29e9cf0">
+      <ID>Dim_Prediction</ID>
+      <Name>Dim_Prediction</Name>
+      <DimensionID>Dim_Prediction</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="9b6bdc13-0b92-4f4a-92eb-d958ce30f9ea">
+          <AttributeID>Prediction SK</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="97ea3274-7df9-4d08-b22f-1c14ee90ada0">
+          <AttributeID>Model Version</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="aad361d7-ae03-425d-a7a5-fdcf4976805d">
+          <AttributeID>Model Run ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ac8cedb9-42f3-4cf5-acf4-0f8d7907d3b8">
+          <AttributeID>Decision Threshold</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="12133f6d-bc55-41e5-907d-7bbc367cf24c">
+          <AttributeID>Dataset Split</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8a5ca439-5123-4535-8bdd-d71958ffbcc0">
+          <AttributeID>Risk Level</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="440d6a19-70b4-4a21-9b42-429fc30c5e32">
+          <AttributeID>Risk Level Order</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7d78c3fa-1c26-4aad-9fe2-f2aa2b576d8c">
+          <AttributeID>Actual Label</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e2134af2-05e4-4425-91db-839c4dcc445d">
+          <AttributeID>Predicted Label</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="56db4cfb-cf88-4b20-a356-76ba188b66ff">
+          <AttributeID>Outcome</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7f0efd1e-8282-47d8-ac04-54325ba9c1af">
+          <AttributeID>Is Correct</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="ddb03411-6a5c-4ac4-9bd5-5cecab2cda39">
+      <ID>Dim_FinancialProfile</ID>
+      <Name>Dim_FinancialProfile</Name>
+      <DimensionID>Dim_FinancialProfile</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="012328ca-e9e9-4ded-a173-8285f7936f57">
+          <AttributeID>Financial Profile SK</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="bb918959-bc00-4fe8-bc22-9a7f2449ee02">
+          <AttributeID>Checking Status</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4676a457-b6bb-4cf6-a7e0-242eaf0ad079">
+          <AttributeID>Savings Status</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e4d89c82-9ee6-4971-ad64-7c0ca5dc691c">
+          <AttributeID>Credit History</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2b756155-5000-459e-9fec-3f90039517f9">
+          <AttributeID>Existing Credits</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d16266ad-c965-4b7f-bf2d-29c0ce65814a">
+          <AttributeID>Other Payment Plans</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="f0b6ddf7-7877-43cd-83a9-06e652ca5202">
+      <ID>Dim_Credit</ID>
+      <Name>Dim_Credit</Name>
+      <DimensionID>Dim_Credit</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="9f193696-1136-459c-aa83-5c4b30875321">
+          <AttributeID>Credit SK</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6691b64a-08ad-4053-b164-4bf4585aed53">
+          <AttributeID>Purpose</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1e407945-56fe-4ed7-b5ca-6c0a5c6ade65">
+          <AttributeID>Purpose Category</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="622ddd90-cfad-4e44-bdd9-298dd026689c">
+          <AttributeID>Amount Group</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="be6ba34d-d7c1-40cb-8d36-2154cfad5579">
+          <AttributeID>Amount Group Order</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0601730e-71d3-4dd0-bbd5-19cd6b7768e3">
+          <AttributeID>Duration Band</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f78e5da3-3ae1-4502-907e-75ff277f8a63">
+          <AttributeID>Duration Band Order</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a42a1fa9-369c-4e98-8760-7c200f0d4442">
+          <AttributeID>Duration Group</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="bc58dbab-cd11-40a2-aa63-c81db9ec7e05">
+          <AttributeID>Duration Group Order</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d72a660a-a829-42f0-9d22-7b418e72830a">
+          <AttributeID>Installment Commitment</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="548825e6-fc46-4134-84f5-cfcc124e6848">
+          <AttributeID>Other Parties</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="2ccb1e6a-c06e-4001-9d69-279fcc6ab5aa">
+          <HierarchyID>Hiérarchie</HierarchyID>
+        </Hierarchy>
+        <Hierarchy dwd:design-time-name="911f936f-22f0-485a-ad22-a815c1fbfd20">
+          <HierarchyID>Hiérarchie 1</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="c5a56c16-05c7-4d77-b4ce-cd18d0815d3e">
+      <ID>Dim_Client</ID>
+      <Name>Dim_Client</Name>
+      <DimensionID>Dim_Client</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="48fe8e93-7dfa-449a-891f-c6afb6f9e468">
+          <AttributeID>Client SK</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e9b0e173-22bb-4e53-8cab-418c4387b573">
+          <AttributeID>Age</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9d3314d8-ff88-421a-8bdf-e6fbb434b284">
+          <AttributeID>Age Band</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="711979a9-b49c-4b11-9742-6b2d581e22c0">
+          <AttributeID>Age Band Order</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="591db8c5-3932-4edd-bf23-50f0d97c277a">
+          <AttributeID>Age Group</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="58dee5d5-6b1c-4e91-8e83-40c121590f4e">
+          <AttributeID>Sex</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d44d6a1a-ea35-45d7-a8b8-1c90cb382c7d">
+          <AttributeID>Personal Status</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0915ba97-afea-4370-af2b-350359ea4793">
+          <AttributeID>Employment</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c7e1f351-dd6d-4504-afde-2a9672c1c82e">
+          <AttributeID>Job</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d8a58208-1819-4d7d-b5b0-a030cec19a10">
+          <AttributeID>Housing</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="242f107a-9956-4d04-a3a4-926f09b590a9">
+          <AttributeID>Property Magnitude</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b5d2dbc5-eb2e-4691-963c-c4dccc8128ac">
+          <AttributeID>Residence Since</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2b298f7a-a0b3-4278-9fef-ada006c1384c">
+          <AttributeID>Num Dependents</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f9748f68-73c6-44d2-af46-1ef91130f741">
+          <AttributeID>Own Telephone</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c45b3bc8-5e82-45e0-a324-43031a8fcefc">
+          <AttributeID>Foreign Worker</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="d88ac84e-a106-40a4-b9f3-4ca95cd2a376">
+          <HierarchyID>Hiérarchie</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="1ce59774-91df-4268-aeba-a84d5ae9eb7b">
+      <ID>Fact Credit Risk</ID>
+      <Name>Fact Credit Risk</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="2f386ca2-eaa2-4a29-86f0-43e29e0ece84">
+          <ID>Credit Count</ID>
+          <Name>Credit Count</Name>
+          <Source dwd:design-time-name="9f6271ff-4661-41a7-b6cd-52ff275418d0">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="222bdcb6-b97f-4ea9-b864-99eb83b8e7ac">
+              <TableID>dbo_Fact_Credit_Risk</TableID>
+              <ColumnID>Credit_Count</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="3f5a9132-2c71-46bc-a06f-dd0bae7c4ff1">
+          <ID>Credit Amount</ID>
+          <Name>Credit Amount</Name>
+          <DataType>BigInt</DataType>
+          <Source dwd:design-time-name="1f7641d1-1227-493e-a589-9b6b47accffc">
+            <DataType>BigInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="587fc5f9-e3e7-4ab7-a454-7f9666211596">
+              <TableID>dbo_Fact_Credit_Risk</TableID>
+              <ColumnID>Credit_Amount</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="dbaa1f33-e2a8-405e-a663-0b78ba9f0c34">
+          <ID>Duration Months</ID>
+          <Name>Duration Months</Name>
+          <Source dwd:design-time-name="4537ff4d-cb1a-40c4-bd1e-d3c44a7ee1b2">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="d3d21f8d-45cc-411d-b3cb-6dcb9a06a8ed">
+              <TableID>dbo_Fact_Credit_Risk</TableID>
+              <ColumnID>Duration_Months</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="50da0ff9-c560-4111-9195-6fa46ac6776c">
+          <ID>Risk Probability</ID>
+          <Name>Risk Probability</Name>
+          <Source dwd:design-time-name="da661bb4-3379-4610-970b-6d93a046343b">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="56f41e2e-b065-4233-b155-d31477d7778b">
+              <TableID>dbo_Fact_Credit_Risk</TableID>
+              <ColumnID>Risk_Probability</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="282b7410-4c94-4f85-a9bb-a21f39762d17">
+          <ID>Actual Risk</ID>
+          <Name>Actual Risk</Name>
+          <Source dwd:design-time-name="add4525c-2615-4e46-9a21-d05f2d83ff9b">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="c11525ca-05f9-47e5-b94c-80e0a49a645d">
+              <TableID>dbo_Fact_Credit_Risk</TableID>
+              <ColumnID>Actual_Risk</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="ab059ee1-ec2a-43fa-af6b-0e424f7cb3c2">
+          <ID>Predicted Risk</ID>
+          <Name>Predicted Risk</Name>
+          <Source dwd:design-time-name="d2179481-f0c4-401b-8fd6-78136b00ab57">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="790fe27e-6159-41af-9f64-bd6d31be7dfc">
+              <TableID>dbo_Fact_Credit_Risk</TableID>
+              <ColumnID>Predicted_Risk</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="f0125c9e-8d25-45f1-a6f5-0a6eb6015c8a">
+          <ID>Correct Prediction</ID>
+          <Name>Correct Prediction</Name>
+          <Source dwd:design-time-name="9a637bdc-af93-4dd3-9690-37866adbf16d">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="a2c3c1aa-c362-4b00-b119-abe1cc4b425d">
+              <TableID>dbo_Fact_Credit_Risk</TableID>
+              <ColumnID>Correct_Prediction</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="848c9967-8454-48f9-b7ba-ba689c0e85e8">
+          <ID>TP</ID>
+          <Name>TP</Name>
+          <Source dwd:design-time-name="1557cb0a-31ea-4e48-922b-98fff6a1bd49">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="5a6e5d0a-66b1-4eb9-a1e2-bdedf99ddb44">
+              <TableID>dbo_Fact_Credit_Risk</TableID>
+              <ColumnID>TP</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="122c34eb-a75e-40ba-b209-e5b45b3dd68c">
+          <ID>FP</ID>
+          <Name>FP</Name>
+          <Source dwd:design-time-name="1742685c-9804-401b-8346-91ceedf86188">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="628c9709-5099-459c-8936-fc8896fed0ae">
+              <TableID>dbo_Fact_Credit_Risk</TableID>
+              <ColumnID>FP</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="f251416d-eb04-4a21-b1b7-87ba8682fecc">
+          <ID>TN</ID>
+          <Name>TN</Name>
+          <Source dwd:design-time-name="47a9c388-06b9-43a6-ac8c-a2eb7738fb9e">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="9b822e66-6eb4-475b-aca3-5408c00eaa09">
+              <TableID>dbo_Fact_Credit_Risk</TableID>
+              <ColumnID>TN</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="00b03595-4fff-4dd3-9836-f3814c144fde">
+          <ID>FN</ID>
+          <Name>FN</Name>
+          <Source dwd:design-time-name="cf67c4d7-1538-45d8-a20f-42a9c852da14">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="157387ea-1028-4899-b03c-97adfa738e87">
+              <TableID>dbo_Fact_Credit_Risk</TableID>
+              <ColumnID>FN</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="f1e29a30-dad3-4f75-b622-2aa4f51d0f1f">
+          <ID>Error Cost</ID>
+          <Name>Error Cost</Name>
+          <Source dwd:design-time-name="06c6c46b-d3ec-4828-8050-ba2d340840e8">
+            <DataType>UnsignedInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="ff040465-8448-414d-b59c-eb43260cf354">
+              <TableID>dbo_Fact_Credit_Risk</TableID>
+              <ColumnID>Error_Cost</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="2704f304-eb46-4d66-8018-77385d209719">
+          <CubeDimensionID>Dim_Prediction</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="a041ae3e-dd61-4c58-9c23-f57ab8c1f9e5">
+              <AttributeID>Prediction SK</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="672e2f63-43a6-4100-a335-952ae5d73c1a">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="e9b16da1-0a2e-4022-9f02-2231a580bd05">
+                    <TableID>dbo_Fact_Credit_Risk</TableID>
+                    <ColumnID>Prediction_SK</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="65ee7b05-59ef-4677-ab8a-23be8e85c30b">
+          <CubeDimensionID>Dim_FinancialProfile</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="af24a1e4-33d3-4a4b-a108-8e670da825fe">
+              <AttributeID>Financial Profile SK</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="9b149c62-a29d-4ec4-ac73-e8a127b35d4b">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="65a3327d-580e-4166-bcb9-1967bff07113">
+                    <TableID>dbo_Fact_Credit_Risk</TableID>
+                    <ColumnID>Financial_Profile_SK</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="e43e44f0-0aee-482f-89fb-7889654056c7">
+          <CubeDimensionID>Dim_Credit</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="e0740199-2811-415d-8853-8557b3396508">
+              <AttributeID>Credit SK</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="dce61449-968f-422e-9e97-411f6112c96e">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="902fa7ef-61c6-4794-b326-0fa677a446b4">
+                    <TableID>dbo_Fact_Credit_Risk</TableID>
+                    <ColumnID>Credit_SK</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="91be84ae-71ae-43d3-9ba6-87a266cd13ca">
+          <CubeDimensionID>Dim_Client</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="49316706-2465-4927-8b71-5462a9b39f7c">
+              <AttributeID>Client SK</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="0de21ed4-f7ac-42dd-87e9-bf3a36a924e6">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="3c272a22-9f3b-40ad-8e63-a6246b9602f1">
+                    <TableID>dbo_Fact_Credit_Risk</TableID>
+                    <ColumnID>Client_SK</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="c39f52b4-6c5c-47ca-be69-05967a1a12c2">
+    <DataSourceViewID>CreditRisk_DSV</DataSourceViewID>
+  </Source>
+  <MdxScripts>
+    <MdxScript dwd:design-time-name="9fd02216-5ca5-4551-a9dc-1581d9d467b8">
+      <ID>MdxScript</ID>
+      <Name>MdxScript</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <Commands>
+        <Command>
+          <Text>/*
+La commande CALCULATE contrôle l'agrégation des cellules feuilles dans le cube.
+Si la commande CALCULATE est supprimée ou modifiée, les données au sein du cube sont affectées.
+Vous devez modifier cette commande uniquement si vous spécifiez manuellement la façon dont le cube est agrégé.
+*/
+CALCULATE;
+/* ---------- Volume et montant ---------- */
+CREATE MEMBER CURRENTCUBE.[Measures].[Montant Moyen] AS
+    IIF([Measures].[Credit Count] = 0, NULL, [Measures].[Credit Amount] / [Measures].[Credit Count]),
+    FORMAT_STRING = "#,##0", VISIBLE = 1;
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Duree Moyenne] AS
+    IIF([Measures].[Credit Count] = 0, NULL, [Measures].[Duration Months] / [Measures].[Credit Count]),
+    FORMAT_STRING = "#,##0.0", VISIBLE = 1;
+
+/* ---------- Risque ---------- */
+CREATE MEMBER CURRENTCUBE.[Measures].[Taux Bad Reel] AS
+    IIF([Measures].[Credit Count] = 0, NULL, [Measures].[Actual Risk] / [Measures].[Credit Count]),
+    FORMAT_STRING = "Percent", VISIBLE = 1;
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Taux Bad Predit] AS
+    IIF([Measures].[Credit Count] = 0, NULL, [Measures].[Predicted Risk] / [Measures].[Credit Count]),
+    FORMAT_STRING = "Percent", VISIBLE = 1;
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Probabilite Moyenne] AS
+    IIF([Measures].[Credit Count] = 0, NULL, [Measures].[Risk Probability] / [Measures].[Credit Count]),
+    FORMAT_STRING = "0.000", VISIBLE = 1;
+
+/* ---------- Performance ML (filtrer Dataset Split = test) ---------- */
+CREATE MEMBER CURRENTCUBE.[Measures].[Accuracy] AS
+    IIF([Measures].[Credit Count] = 0, NULL, [Measures].[Correct Prediction] / [Measures].[Credit Count]),
+    FORMAT_STRING = "Percent", VISIBLE = 1;
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Precision] AS
+    IIF([Measures].[TP] + [Measures].[FP] = 0, NULL,
+        [Measures].[TP] / ([Measures].[TP] + [Measures].[FP])),
+    FORMAT_STRING = "Percent", VISIBLE = 1;
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Recall] AS
+    IIF([Measures].[TP] + [Measures].[FN] = 0, NULL,
+        [Measures].[TP] / ([Measures].[TP] + [Measures].[FN])),
+    FORMAT_STRING = "Percent", VISIBLE = 1;
+
+CREATE MEMBER CURRENTCUBE.[Measures].[F1 Score] AS
+    IIF([Measures].[Precision] + [Measures].[Recall] = 0, NULL,
+        2 * [Measures].[Precision] * [Measures].[Recall] / ([Measures].[Precision] + [Measures].[Recall])),
+    FORMAT_STRING = "0.000", VISIBLE = 1;
+
+CREATE MEMBER CURRENTCUBE.[Measures].[Cout Moyen] AS
+    IIF([Measures].[Credit Count] = 0, NULL, [Measures].[Error Cost] / [Measures].[Credit Count]),
+    FORMAT_STRING = "0.000", VISIBLE = 1;
+
+</Text>
+        </Command>
+      </Commands>
+    </MdxScript>
+  </MdxScripts>
+</Cube>

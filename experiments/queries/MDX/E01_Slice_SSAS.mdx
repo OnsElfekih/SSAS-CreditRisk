@@ -1,0 +1,24 @@
+-- E01 - Slice on the test dataset
+-- Reconstructed query
+
+SELECT
+{
+    [Measures].[Credit Count],
+    [Measures].[TP],
+    [Measures].[FP],
+    [Measures].[TN],
+    [Measures].[FN],
+    [Measures].[Accuracy],
+    [Measures].[Precision],
+    [Measures].[Recall],
+    [Measures].[F1 Score],
+    [Measures].[Error Cost],
+    [Measures].[Cout Moyen]
+} ON COLUMNS
+
+FROM [CreditRisk_Cube]
+
+WHERE
+(
+    [Dim_Prediction].[Dataset Split].&[test]
+);

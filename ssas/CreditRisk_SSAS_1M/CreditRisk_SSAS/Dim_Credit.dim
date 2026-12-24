@@ -1,0 +1,421 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="08fda0a3-890a-446b-92ed-65c0290f57e0" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim_Credit</ID>
+  <Name>Dim_Credit</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="9" scrolltop="-4160" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="87" x="3678" y="11589" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Credit" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="4207" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00006f10000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Credit" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>9</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-4160</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>87</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ARDiagramLayout</Name>
+      <Value>
+        <DiagramLayout ZoomPercent="100" ViewPortX="0" ViewPortY="0" xmlns="">
+          <Shapes NodeWidth="170">
+            <Shape Id="Credit SK" Expanded="false">
+              <Attributes>
+                <Attribute Id="Credit SK" />
+                <Attribute Id="Amount Group" />
+                <Attribute Id="Amount Group Order" />
+                <Attribute Id="Duration Band Order" />
+                <Attribute Id="Duration Group Order" />
+                <Attribute Id="Installment Commitment" />
+                <Attribute Id="Other Parties" />
+              </Attributes>
+              <Position x="20" y="20" />
+            </Shape>
+            <Shape Id="Duration Band" Expanded="false">
+              <Attributes>
+                <Attribute Id="Duration Band" />
+              </Attributes>
+              <Position x="237" y="20" />
+            </Shape>
+            <Shape Id="Duration Group" Expanded="false">
+              <Attributes>
+                <Attribute Id="Duration Group" />
+              </Attributes>
+              <Position x="455" y="20" />
+            </Shape>
+            <Shape Id="Purpose" Expanded="false">
+              <Attributes>
+                <Attribute Id="Purpose" />
+              </Attributes>
+              <Position x="237" y="68" />
+            </Shape>
+            <Shape Id="Purpose Category" Expanded="false">
+              <Attributes>
+                <Attribute Id="Purpose Category" />
+              </Attributes>
+              <Position x="455" y="68" />
+            </Shape>
+          </Shapes>
+        </DiagramLayout>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="0b5f62b3-bded-4284-804b-84035d21b4d0">
+    <DataSourceViewID>CreditRisk_DSV</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="f883b26b-9d30-4b82-845a-5a0c8a468153">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="980870db-7df7-443b-929c-625633d05883">
+      <ID>Credit SK</ID>
+      <Name>Credit SK</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="764a5c93-490f-44b8-99ff-bdcacc9a406c">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="0b4db63d-bdd2-46f1-b26f-b6ed7ca156db">
+            <TableID>dbo_Dim_Credit</TableID>
+            <ColumnID>Credit_SK</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="8a7c715e-ddc9-4cf2-a5e5-35887fcdf472">
+        <DataType>WChar</DataType>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="ed8512c2-6701-4cee-b5d6-18a844d2494d">
+          <TableID>dbo_Dim_Credit</TableID>
+          <ColumnID>Credit_ID</ColumnID>
+        </Source>
+      </NameColumn>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="e0aa055a-7b04-4ed9-806c-682a42a0d057">
+          <AttributeID>Purpose</AttributeID>
+          <Name>Purpose</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="10bf0dea-239e-460c-bdbc-a2871a8f8a26">
+          <AttributeID>Amount Group</AttributeID>
+          <Name>Amount_Group_Order</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="2296a567-cc5e-41f4-b2c8-abcc8c54f964">
+          <AttributeID>Amount Group Order</AttributeID>
+          <Name>Amount Group</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="a129bc89-150b-4338-95a1-3d0a18a0f07a">
+          <AttributeID>Duration Band</AttributeID>
+          <Name>Duration Band</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="61ed65fe-28b2-4c2d-a2e5-8aa095b2fcb2">
+          <AttributeID>Duration Band Order</AttributeID>
+          <Name>Duration Band Order</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="6ddd16fc-e895-4aa2-b00a-d211fae1b8f8">
+          <AttributeID>Duration Group Order</AttributeID>
+          <Name>Duration Group Order</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="0004eea1-4bc3-490c-93b1-dc2df68bd2ee">
+          <AttributeID>Installment Commitment</AttributeID>
+          <Name>Installment Commitment</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="07cdadcc-9153-44d6-befb-0d369b224ba4">
+          <AttributeID>Other Parties</AttributeID>
+          <Name>Other Parties</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="b752fec2-954d-4371-938f-f2479cde905c">
+      <ID>Purpose</ID>
+      <Name>Purpose</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="6ef965da-6136-4db3-a76b-ffda66f69fbd">
+          <DataType>WChar</DataType>
+          <DataSize>30</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="53a895a9-085b-431c-ba63-fc444828ac3f">
+            <TableID>dbo_Dim_Credit</TableID>
+            <ColumnID>Purpose</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="9ac00863-b559-4c5c-bcb0-fcc8a8a8d695">
+          <AttributeID>Purpose Category</AttributeID>
+          <Name>Purpose Category</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="bf96ec82-15ac-492e-84aa-8d5b2d043025">
+      <ID>Purpose Category</ID>
+      <Name>Purpose Category</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="bded9e28-2e25-41de-ab3c-1f95779af68e">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="8edf6ce5-24d8-419e-af01-0b3cadfe14ed">
+            <TableID>dbo_Dim_Credit</TableID>
+            <ColumnID>Purpose_Category</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="55314301-a966-4737-b428-40b6f439726e">
+      <ID>Amount Group</ID>
+      <Name>Amount_Group_Order</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="38111f2e-ae60-4719-a139-2cfb914195b2">
+          <DataType>UnsignedTinyInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="86203080-1bd4-4057-91bd-7dca3f69406b">
+            <TableID>dbo_Dim_Credit</TableID>
+            <ColumnID>Amount_Group_Order</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="8a5da2db-cbab-41d2-ab9a-922aec3e80d7">
+      <ID>Amount Group Order</ID>
+      <Name>Amount Group</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="d8c4ae40-e78d-4c67-ae58-42951a78cd2d">
+          <DataType>UnsignedTinyInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="805eb046-25ba-4f5f-a5c8-01d0565b7948">
+            <TableID>dbo_Dim_Credit</TableID>
+            <ColumnID>Amount_Group_Order</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="cffaffa2-77e2-440d-946e-e23836db8d64">
+        <DataType>WChar</DataType>
+        <DataSize>15</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="4b23f7d1-7d8b-417c-8108-957c8ce72468">
+          <TableID>dbo_Dim_Credit</TableID>
+          <ColumnID>Amount_Group</ColumnID>
+        </Source>
+      </NameColumn>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="90438b5c-38b0-48d7-b92f-0c158962df02">
+      <ID>Duration Band</ID>
+      <Name>Duration Band</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="18720c21-b238-4dbc-b312-c4ef55022b5d">
+          <DataType>UnsignedTinyInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="532d4635-2345-45a1-9d41-3da36d43c0b9">
+            <TableID>dbo_Dim_Credit</TableID>
+            <ColumnID>Duration_Band_Order</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="5aabdc17-38cb-4cb9-9752-07505870c0fa">
+        <DataType>WChar</DataType>
+        <DataSize>10</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="c5812608-1074-497b-ba34-488e3499138c">
+          <TableID>dbo_Dim_Credit</TableID>
+          <ColumnID>Duration_Band</ColumnID>
+        </Source>
+      </NameColumn>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="fc4cb9d0-f33a-4b56-bac6-eb9b9873238c">
+          <AttributeID>Duration Group</AttributeID>
+          <Name>Duration Group</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="ba915e17-77b1-4a48-8674-227883ab5ded">
+      <ID>Duration Band Order</ID>
+      <Name>Duration Band Order</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="a16d0055-aa53-454c-b476-7eec34f10dc3">
+          <DataType>UnsignedTinyInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="314a10e1-a8e6-49c3-acad-05a4fdd8777f">
+            <TableID>dbo_Dim_Credit</TableID>
+            <ColumnID>Duration_Band_Order</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="158b97a6-d0f9-4f85-89e0-a18198d7beb8">
+      <ID>Duration Group</ID>
+      <Name>Duration Group</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="9b0f41a8-19c1-44cd-bb03-66b1fa6e2ad2">
+          <DataType>UnsignedTinyInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c9829484-9898-4188-86d9-86827e03a12f">
+            <TableID>dbo_Dim_Credit</TableID>
+            <ColumnID>Duration_Group_Order</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="dabce4ad-bdee-4a22-a4ff-bee446a1d68e">
+        <DataType>WChar</DataType>
+        <DataSize>10</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="07a99daf-ca37-44a7-a2eb-99c8210d0280">
+          <TableID>dbo_Dim_Credit</TableID>
+          <ColumnID>Duration_Group</ColumnID>
+        </Source>
+      </NameColumn>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="2297eaa4-88c5-4c7a-8710-5fdd69d68bca">
+      <ID>Duration Group Order</ID>
+      <Name>Duration Group Order</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="fedc4435-f9cb-42a2-9570-6b5f1acb89ef">
+          <DataType>UnsignedTinyInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="acedfe8d-dc37-431a-85a0-925412a9db1c">
+            <TableID>dbo_Dim_Credit</TableID>
+            <ColumnID>Duration_Group_Order</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="9be22647-356c-4874-8ffc-edd2dbc52e9a">
+      <ID>Installment Commitment</ID>
+      <Name>Installment Commitment</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="b88c491e-c4d8-44b1-98ba-472d19f33f40">
+          <DataType>UnsignedTinyInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="8d178bd1-6e01-4850-b1d2-d16ff0b00969">
+            <TableID>dbo_Dim_Credit</TableID>
+            <ColumnID>Installment_Commitment</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="13982394-94d9-4b85-a8d5-f9f777a74f39">
+      <ID>Other Parties</ID>
+      <Name>Other Parties</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="0b1e78f1-b576-4336-be67-db36358a5f41">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4ffd586d-05d7-4bdd-aa25-62ec719aeb92">
+            <TableID>dbo_Dim_Credit</TableID>
+            <ColumnID>Other_Parties</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="208d257e-ed7c-4d6a-8e06-0e6a5de1d921">
+      <ID>Hiérarchie</ID>
+      <Name>Hiérarchie Objet</Name>
+      <Levels>
+        <Level dwd:design-time-name="7d59e1fc-0a24-479a-8f09-69963e29179f">
+          <ID>Purpose Category</ID>
+          <Name>Purpose Category</Name>
+          <SourceAttributeID>Purpose Category</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="a7b14526-8ab8-4d4f-bbe3-f9fd9f43c8a1">
+          <ID>Purpose</ID>
+          <Name>Purpose</Name>
+          <SourceAttributeID>Purpose</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+    <Hierarchy dwd:design-time-name="1d940738-66ee-441f-88bc-70b2286e362d">
+      <ID>Hiérarchie 1</ID>
+      <Name>Hiérarchie Durée</Name>
+      <Levels>
+        <Level dwd:design-time-name="472ff641-0d63-4cfb-93cf-79cc82998aea">
+          <ID>Duration Group</ID>
+          <Name>Duration Group</Name>
+          <SourceAttributeID>Duration Group</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="b9565dfe-58e2-4673-ab87-37020dc99ab7">
+          <ID>Duration Band</ID>
+          <Name>Duration Band</Name>
+          <SourceAttributeID>Duration Band</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

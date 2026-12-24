@@ -1,0 +1,35 @@
+-- E06 - Pivot by age and duration
+-- Reconstructed queries
+
+-- Orientation 1: Age on rows, duration on columns
+
+SELECT
+
+NON EMPTY
+[Dim_Credit].[Duration Group].[Duration Group].Members
+ON COLUMNS,
+
+NON EMPTY
+[Dim_Client].[Age Band].[Age Band].Members
+ON ROWS
+
+FROM [CreditRisk_Cube]
+
+WHERE ([Measures].[Taux Bad Reel]);
+
+
+-- Orientation 2: Duration on rows, age on columns
+
+SELECT
+
+NON EMPTY
+[Dim_Client].[Age Band].[Age Band].Members
+ON COLUMNS,
+
+NON EMPTY
+[Dim_Credit].[Duration Group].[Duration Group].Members
+ON ROWS
+
+FROM [CreditRisk_Cube]
+
+WHERE ([Measures].[Taux Bad Reel]);

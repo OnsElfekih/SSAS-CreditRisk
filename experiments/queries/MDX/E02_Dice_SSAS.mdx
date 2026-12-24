@@ -1,0 +1,27 @@
+SELECT
+{
+    [Measures].[Credit Count],
+    [Measures].[Credit Amount],
+    [Measures].[Actual Risk],
+    [Measures].[Predicted Risk],
+    [Measures].[Taux Bad Reel],
+    [Measures].[Taux Bad Predit]
+} ON COLUMNS,
+
+NON EMPTY
+CrossJoin(
+    Filter(
+        [Dim_Client].[Age Band].[Age Band].Members,
+        [Dim_Client].[Age Band].CurrentMember.Name = "19-24"
+        OR
+        [Dim_Client].[Age Band].CurrentMember.Name = "25-34"
+    ),
+    Filter(
+        [Dim_Credit].[Duration Group].[Duration Group].Members,
+        [Dim_Credit].[Duration Group].CurrentMember.Name = "Moyen"
+        OR
+        [Dim_Credit].[Duration Group].CurrentMember.Name = "Long"
+    )
+) ON ROWS
+
+FROM [CreditRisk_Cube];

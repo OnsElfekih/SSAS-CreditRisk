@@ -1,0 +1,51 @@
+# SQL Server
+*.mdf
+*.ldf
+*.ndf
+*.bak
+storage_1M/
+
+# Visual Studio et SSAS
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.deploymenttargets
+*.deploymentoptions
+*.asdatabase
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+*.pfx
+*.pem
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Resultats intermediaires et doublons
+/experiments/E02_*.csv
+
+# Anciens scripts de benchmark
+/experiments/E02_Benchmark_Cold.ps1
+/experiments/E02_Benchmark_Warm.ps1
+
+
+/reports/

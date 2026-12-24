@@ -1,0 +1,19 @@
+﻿-- E04 - Roll-up by credit purpose
+-- Reconstructed query
+
+SELECT
+{
+    [Measures].[Credit Count],
+    [Measures].[Credit Amount],
+    [Measures].[Actual Risk],
+    [Measures].[Montant Moyen],
+    [Measures].[Taux Bad Reel]
+} ON COLUMNS,
+
+NON EMPTY
+Hierarchize(
+    [Dim_Credit].[Hiérarchie Objet].Members,
+    POST
+) ON ROWS
+
+FROM [CreditRisk_Cube];

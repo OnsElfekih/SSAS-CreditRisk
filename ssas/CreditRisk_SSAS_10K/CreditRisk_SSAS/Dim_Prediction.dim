@@ -1,0 +1,343 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="33b7bcca-598b-42d7-9f8a-5747df7b837d" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim_Prediction</ID>
+  <Name>Dim_Prediction</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="15" scrolltop="-3353" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="99" x="3678" y="11589" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Prediction" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3704" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000780e000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Prediction" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>15</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-3353</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>99</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ARDiagramLayout</Name>
+      <Value>
+        <DiagramLayout ZoomPercent="100" ViewPortX="0" ViewPortY="0" xmlns="">
+          <Shapes NodeWidth="144">
+            <Shape Id="Prediction SK" Expanded="true">
+              <Attributes>
+                <Attribute Id="Prediction SK" />
+                <Attribute Id="Actual Label" />
+                <Attribute Id="Dataset Split" />
+                <Attribute Id="Decision Threshold" />
+                <Attribute Id="Is Correct" />
+                <Attribute Id="Model Run ID" />
+                <Attribute Id="Model Version" />
+                <Attribute Id="Outcome" />
+                <Attribute Id="Predicted Label" />
+                <Attribute Id="Risk Level" />
+                <Attribute Id="Risk Level Order" />
+              </Attributes>
+              <Position x="20" y="20" />
+            </Shape>
+          </Shapes>
+        </DiagramLayout>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="1966c7e8-6d22-4551-adb7-0fad9c82b9e3">
+    <DataSourceViewID>CreditRisk_DSV</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="a4d05873-f4b7-4fd1-a364-91600756ae32">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="86420b32-dcce-433c-a2a4-65b109d7a991">
+      <ID>Prediction SK</ID>
+      <Name>Prediction SK</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="ad6c9dfd-e381-4ddb-bcfe-eed93e6ebf02">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="43ec0e2f-7103-45e3-b61e-d9c91da31ce5">
+            <TableID>dbo_Dim_Prediction</TableID>
+            <ColumnID>Prediction_SK</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="f79f700c-45eb-4e20-80d3-561f8dbb0f0b">
+          <AttributeID>Model Version</AttributeID>
+          <Name>Model Version</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="46b8ca57-68c7-46e5-87fb-75d6caa1ecf1">
+          <AttributeID>Model Run ID</AttributeID>
+          <Name>Model Run ID</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="b538c4e3-cdca-46ce-8621-485788eaba59">
+          <AttributeID>Decision Threshold</AttributeID>
+          <Name>Decision Threshold</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="a6048e4c-fbfa-4eb6-bb40-e7ed35366848">
+          <AttributeID>Dataset Split</AttributeID>
+          <Name>Dataset Split</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="d745f47a-2c38-497f-aa31-d74683acead8">
+          <AttributeID>Risk Level</AttributeID>
+          <Name>Risk Level</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="373f9c06-14b8-45d2-929e-fbc25723dc60">
+          <AttributeID>Risk Level Order</AttributeID>
+          <Name>Risk Level Order</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e4506ce2-33b0-4361-819a-b693fb075359">
+          <AttributeID>Actual Label</AttributeID>
+          <Name>Actual Label</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="ce4412b8-2743-4d20-84ec-23f680439125">
+          <AttributeID>Predicted Label</AttributeID>
+          <Name>Predicted Label</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="44f084f1-effa-453a-bff5-f6d06c97f65d">
+          <AttributeID>Outcome</AttributeID>
+          <Name>Outcome</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="76481c19-26d3-4f73-a24c-6be0180ec3b5">
+          <AttributeID>Is Correct</AttributeID>
+          <Name>Is Correct</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="6737f98f-3ace-49a3-a1d8-245f8d1384c6">
+      <ID>Model Version</ID>
+      <Name>Model Version</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="194f5d7e-14e3-4f33-8b56-1b323d733209">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2a12ce97-d8c6-4b1b-890d-9ac41b79e1ae">
+            <TableID>dbo_Dim_Prediction</TableID>
+            <ColumnID>Model_Version</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="e5029925-b8bc-4186-b6a5-faa3ad678ebe">
+      <ID>Model Run ID</ID>
+      <Name>Model Run ID</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="dab48ab7-51c4-4916-8d27-4312ec1bcaa5">
+          <DataType>WChar</DataType>
+          <DataSize>32</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a9e4d6f5-73a4-4aa6-b772-6c831fd3d363">
+            <TableID>dbo_Dim_Prediction</TableID>
+            <ColumnID>Model_Run_ID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="97c9ce10-0942-4d73-984e-fae0d2ff2550">
+      <ID>Decision Threshold</ID>
+      <Name>Decision Threshold</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="7686ec89-ef3e-4b90-9558-cb3fefd1ebb4">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="ccbf7d32-1ec4-41c2-9f66-1faec9e6d864">
+            <TableID>dbo_Dim_Prediction</TableID>
+            <ColumnID>Decision_Threshold</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="b4f7a94c-ea66-4548-833d-1cab1f6c54ac">
+      <ID>Dataset Split</ID>
+      <Name>Dataset Split</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="b5f3daf7-b3d6-4031-b614-37b81bcc5a40">
+          <DataType>WChar</DataType>
+          <DataSize>10</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c4f2ca37-88be-4324-8eeb-f86e3c242e3b">
+            <TableID>dbo_Dim_Prediction</TableID>
+            <ColumnID>Dataset_Split</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="55029a50-0a90-4a70-b463-c1c6e5d349cc">
+      <ID>Risk Level</ID>
+      <Name>Risk Level</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="9cdf9977-6fd0-4dc3-b655-89506ce5c83b">
+          <DataType>UnsignedTinyInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="ab185d37-c5c3-4fd3-acc8-21a42f3a80cf">
+            <TableID>dbo_Dim_Prediction</TableID>
+            <ColumnID>Risk_Level_Order</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="2f30cdb6-e95c-4487-a3b8-c371af8c352a">
+        <DataType>WChar</DataType>
+        <DataSize>10</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="6b75b96a-e69c-4969-bec2-1374d20cc149">
+          <TableID>dbo_Dim_Prediction</TableID>
+          <ColumnID>Risk_Level</ColumnID>
+        </Source>
+      </NameColumn>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="457635f8-4171-438b-b64d-a47d898e1b92">
+      <ID>Risk Level Order</ID>
+      <Name>Risk Level Order</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="17b960cd-85dc-4bb5-ad61-2333b9f76ae2">
+          <DataType>UnsignedTinyInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="30509b1d-a2d6-426c-9ad8-22e15e3b9ff7">
+            <TableID>dbo_Dim_Prediction</TableID>
+            <ColumnID>Risk_Level_Order</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="f1a1c44c-7265-4391-8b94-6c892c0a8a29">
+      <ID>Actual Label</ID>
+      <Name>Actual Label</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="1c42f9a7-ed00-460b-8bff-33472280b0cc">
+          <DataType>WChar</DataType>
+          <DataSize>10</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="9e96a09b-25bd-4245-9b70-c225ad78dee5">
+            <TableID>dbo_Dim_Prediction</TableID>
+            <ColumnID>Actual_Label</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="c724ec86-75d9-429f-9b6d-26c99ded874e">
+      <ID>Predicted Label</ID>
+      <Name>Predicted Label</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="422bf37c-5766-40a1-8c44-34d58be8bcc9">
+          <DataType>WChar</DataType>
+          <DataSize>10</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="fbf6cc2f-6c61-4018-9884-55588e6beee4">
+            <TableID>dbo_Dim_Prediction</TableID>
+            <ColumnID>Predicted_Label</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="12f0988f-7526-4872-a404-d3df211b711a">
+      <ID>Outcome</ID>
+      <Name>Outcome</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="d91ce780-618f-4576-b700-11fa0144c362">
+          <DataType>WChar</DataType>
+          <DataSize>2</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4bf654ca-5614-4dcd-9cce-6c8dad368875">
+            <TableID>dbo_Dim_Prediction</TableID>
+            <ColumnID>Outcome</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="af75d86a-f4d9-4963-babf-d3371aabdc85">
+      <ID>Is Correct</ID>
+      <Name>Is Correct</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="9069e343-5f07-4eb8-bf0d-6eed3c7b7389">
+          <DataType>WChar</DataType>
+          <DataSize>10</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="d081a99e-9dbd-4988-91b3-f009a980987e">
+            <TableID>dbo_Dim_Prediction</TableID>
+            <ColumnID>Is_Correct</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>
