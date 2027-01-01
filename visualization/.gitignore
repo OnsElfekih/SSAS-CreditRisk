@@ -1,0 +1,26 @@
+# Environnement virtuel Python
+.venv/
+venv/
+
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Configuration locale et secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Journaux de validation
+validation_logs/
+*.log
+
+# Fichiers de sauvegarde
+app_backup.py
+
+# Fichiers temporaires du systeme
+.DS_Store
+Thumbs.db
