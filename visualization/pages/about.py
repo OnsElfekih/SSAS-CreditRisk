@@ -110,9 +110,10 @@ st.markdown(
     SQL Server, puis transférés vers l'entrepôt de données.
 
     SSAS assure l'exploitation multidimensionnelle des
-    données. L'application interroge le cube en MDX
-    et présente les résultats sous forme de tableaux
-    et de visualisations interactives.
+    données. La version locale interroge le cube en MDX.
+    La version publique exploite un export du cube SSAS
+    et reproduit les analyses avec Python, sans connexion
+    au serveur local.
     """
 )
 
@@ -301,7 +302,7 @@ technologies = [
     ),
     (
         "Python et ADOMD.NET",
-        "Connexion au cube et récupération "
+        "Connexion locale au cube et extraction "
         "des résultats analytiques.",
     ),
     (

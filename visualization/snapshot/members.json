@@ -1,0 +1,436 @@
+{
+    "age": {
+        "label": "Tranche d'âge",
+        "hierarchy": "[Dim_Client].[Age Band]",
+        "level": "[Dim_Client].[Age Band].[Age Band]",
+        "members": [
+            {
+                "caption": "19-24",
+                "unique_name": "[Dim_Client].[Age Band].&[1]",
+                "order": 0
+            },
+            {
+                "caption": "25-34",
+                "unique_name": "[Dim_Client].[Age Band].&[2]",
+                "order": 1
+            },
+            {
+                "caption": "35-44",
+                "unique_name": "[Dim_Client].[Age Band].&[3]",
+                "order": 2
+            },
+            {
+                "caption": "45-54",
+                "unique_name": "[Dim_Client].[Age Band].&[4]",
+                "order": 3
+            },
+            {
+                "caption": "55+",
+                "unique_name": "[Dim_Client].[Age Band].&[5]",
+                "order": 4
+            }
+        ]
+    },
+    "sex": {
+        "label": "Sexe",
+        "hierarchy": "[Dim_Client].[Sex]",
+        "level": "[Dim_Client].[Sex].[Sex]",
+        "members": [
+            {
+                "caption": "Femme",
+                "unique_name": "[Dim_Client].[Sex].&[Femme]",
+                "order": 0
+            },
+            {
+                "caption": "Homme",
+                "unique_name": "[Dim_Client].[Sex].&[Homme]",
+                "order": 1
+            }
+        ]
+    },
+    "employment": {
+        "label": "Situation professionnelle",
+        "hierarchy": "[Dim_Client].[Employment]",
+        "level": "[Dim_Client].[Employment].[Employment]",
+        "members": [
+            {
+                "caption": "<1",
+                "unique_name": "[Dim_Client].[Employment].&[<1]",
+                "order": 0
+            },
+            {
+                "caption": ">=7",
+                "unique_name": "[Dim_Client].[Employment].&[>=7]",
+                "order": 1
+            },
+            {
+                "caption": "1<=X<4",
+                "unique_name": "[Dim_Client].[Employment].&[1<=X<4]",
+                "order": 2
+            },
+            {
+                "caption": "4<=X<7",
+                "unique_name": "[Dim_Client].[Employment].&[4<=X<7]",
+                "order": 3
+            },
+            {
+                "caption": "unemployed",
+                "unique_name": "[Dim_Client].[Employment].&[unemployed]",
+                "order": 4
+            }
+        ]
+    },
+    "job": {
+        "label": "Profession",
+        "hierarchy": "[Dim_Client].[Job]",
+        "level": "[Dim_Client].[Job].[Job]",
+        "members": [
+            {
+                "caption": "high qualif/self emp/mgmt",
+                "unique_name": "[Dim_Client].[Job].&[high qualif/self emp/mgmt]",
+                "order": 0
+            },
+            {
+                "caption": "skilled",
+                "unique_name": "[Dim_Client].[Job].&[skilled]",
+                "order": 1
+            },
+            {
+                "caption": "unemp/unskilled non res",
+                "unique_name": "[Dim_Client].[Job].&[unemp/unskilled non res]",
+                "order": 2
+            },
+            {
+                "caption": "unskilled resident",
+                "unique_name": "[Dim_Client].[Job].&[unskilled resident]",
+                "order": 3
+            }
+        ]
+    },
+    "housing": {
+        "label": "Logement",
+        "hierarchy": "[Dim_Client].[Housing]",
+        "level": "[Dim_Client].[Housing].[Housing]",
+        "members": [
+            {
+                "caption": "for free",
+                "unique_name": "[Dim_Client].[Housing].&[for free]",
+                "order": 0
+            },
+            {
+                "caption": "own",
+                "unique_name": "[Dim_Client].[Housing].&[own]",
+                "order": 1
+            },
+            {
+                "caption": "rent",
+                "unique_name": "[Dim_Client].[Housing].&[rent]",
+                "order": 2
+            }
+        ]
+    },
+    "duration": {
+        "label": "Durée du crédit",
+        "hierarchy": "[Dim_Credit].[Duration Group]",
+        "level": "[Dim_Credit].[Duration Group].[Duration Group]",
+        "members": [
+            {
+                "caption": "Court",
+                "unique_name": "[Dim_Credit].[Duration Group].&[1]",
+                "order": 0
+            },
+            {
+                "caption": "Moyen",
+                "unique_name": "[Dim_Credit].[Duration Group].&[2]",
+                "order": 1
+            },
+            {
+                "caption": "Long",
+                "unique_name": "[Dim_Credit].[Duration Group].&[3]",
+                "order": 2
+            }
+        ]
+    },
+    "purpose": {
+        "label": "Catégorie du crédit",
+        "hierarchy": "[Dim_Credit].[Purpose Category]",
+        "level": "[Dim_Credit].[Purpose Category].[Purpose Category]",
+        "members": [
+            {
+                "caption": "Autre",
+                "unique_name": "[Dim_Credit].[Purpose Category].&[Autre]",
+                "order": 0
+            },
+            {
+                "caption": "Équipement",
+                "unique_name": "[Dim_Credit].[Purpose Category].&[Équipement]",
+                "order": 1
+            },
+            {
+                "caption": "Formation",
+                "unique_name": "[Dim_Credit].[Purpose Category].&[Formation]",
+                "order": 2
+            },
+            {
+                "caption": "Professionnel",
+                "unique_name": "[Dim_Credit].[Purpose Category].&[Professionnel]",
+                "order": 3
+            },
+            {
+                "caption": "Véhicule",
+                "unique_name": "[Dim_Credit].[Purpose Category].&[Véhicule]",
+                "order": 4
+            }
+        ]
+    },
+    "amount": {
+        "label": "Groupe de montant",
+        "hierarchy": "[Dim_Credit].[Amount Group]",
+        "level": "[Dim_Credit].[Amount Group].[Amount Group]",
+        "members": [
+            {
+                "caption": "<1000",
+                "unique_name": "[Dim_Credit].[Amount Group].&[1]",
+                "order": 0
+            },
+            {
+                "caption": "1000-2499",
+                "unique_name": "[Dim_Credit].[Amount Group].&[2]",
+                "order": 1
+            },
+            {
+                "caption": "2500-4999",
+                "unique_name": "[Dim_Credit].[Amount Group].&[3]",
+                "order": 2
+            },
+            {
+                "caption": "5000-9999",
+                "unique_name": "[Dim_Credit].[Amount Group].&[4]",
+                "order": 3
+            },
+            {
+                "caption": "10000+",
+                "unique_name": "[Dim_Credit].[Amount Group].&[5]",
+                "order": 4
+            }
+        ]
+    },
+    "checking": {
+        "label": "Statut du compte courant",
+        "hierarchy": "[Dim_FinancialProfile].[Checking Status]",
+        "level": "[Dim_FinancialProfile].[Checking Status].[Checking Status]",
+        "members": [
+            {
+                "caption": "<0",
+                "unique_name": "[Dim_FinancialProfile].[Checking Status].&[<0]",
+                "order": 0
+            },
+            {
+                "caption": ">=200",
+                "unique_name": "[Dim_FinancialProfile].[Checking Status].&[>=200]",
+                "order": 1
+            },
+            {
+                "caption": "0<=X<200",
+                "unique_name": "[Dim_FinancialProfile].[Checking Status].&[0<=X<200]",
+                "order": 2
+            },
+            {
+                "caption": "no checking",
+                "unique_name": "[Dim_FinancialProfile].[Checking Status].&[no checking]",
+                "order": 3
+            }
+        ]
+    },
+    "savings": {
+        "label": "Statut de l'épargne",
+        "hierarchy": "[Dim_FinancialProfile].[Savings Status]",
+        "level": "[Dim_FinancialProfile].[Savings Status].[Savings Status]",
+        "members": [
+            {
+                "caption": "<100",
+                "unique_name": "[Dim_FinancialProfile].[Savings Status].&[<100]",
+                "order": 0
+            },
+            {
+                "caption": ">=1000",
+                "unique_name": "[Dim_FinancialProfile].[Savings Status].&[>=1000]",
+                "order": 1
+            },
+            {
+                "caption": "100<=X<500",
+                "unique_name": "[Dim_FinancialProfile].[Savings Status].&[100<=X<500]",
+                "order": 2
+            },
+            {
+                "caption": "500<=X<1000",
+                "unique_name": "[Dim_FinancialProfile].[Savings Status].&[500<=X<1000]",
+                "order": 3
+            },
+            {
+                "caption": "no known savings",
+                "unique_name": "[Dim_FinancialProfile].[Savings Status].&[no known savings]",
+                "order": 4
+            }
+        ]
+    },
+    "credit_history": {
+        "label": "Historique de crédit",
+        "hierarchy": "[Dim_FinancialProfile].[Credit History]",
+        "level": "[Dim_FinancialProfile].[Credit History].[Credit History]",
+        "members": [
+            {
+                "caption": "all paid",
+                "unique_name": "[Dim_FinancialProfile].[Credit History].&[all paid]",
+                "order": 0
+            },
+            {
+                "caption": "critical/other existing credit",
+                "unique_name": "[Dim_FinancialProfile].[Credit History].&[critical/other existing credit]",
+                "order": 1
+            },
+            {
+                "caption": "delayed previously",
+                "unique_name": "[Dim_FinancialProfile].[Credit History].&[delayed previously]",
+                "order": 2
+            },
+            {
+                "caption": "existing paid",
+                "unique_name": "[Dim_FinancialProfile].[Credit History].&[existing paid]",
+                "order": 3
+            },
+            {
+                "caption": "no credits/all paid",
+                "unique_name": "[Dim_FinancialProfile].[Credit History].&[no credits/all paid]",
+                "order": 4
+            }
+        ]
+    },
+    "existing_credits": {
+        "label": "Crédits existants",
+        "hierarchy": "[Dim_FinancialProfile].[Existing Credits]",
+        "level": "[Dim_FinancialProfile].[Existing Credits].[Existing Credits]",
+        "members": [
+            {
+                "caption": "1",
+                "unique_name": "[Dim_FinancialProfile].[Existing Credits].&[1]",
+                "order": 0
+            },
+            {
+                "caption": "2",
+                "unique_name": "[Dim_FinancialProfile].[Existing Credits].&[2]",
+                "order": 1
+            },
+            {
+                "caption": "3",
+                "unique_name": "[Dim_FinancialProfile].[Existing Credits].&[3]",
+                "order": 2
+            },
+            {
+                "caption": "4",
+                "unique_name": "[Dim_FinancialProfile].[Existing Credits].&[4]",
+                "order": 3
+            }
+        ]
+    },
+    "risk_level": {
+        "label": "Niveau de risque",
+        "hierarchy": "[Dim_Prediction].[Risk Level]",
+        "level": "[Dim_Prediction].[Risk Level].[Risk Level]",
+        "members": [
+            {
+                "caption": "Faible",
+                "unique_name": "[Dim_Prediction].[Risk Level].&[1]",
+                "order": 0
+            },
+            {
+                "caption": "Moyen",
+                "unique_name": "[Dim_Prediction].[Risk Level].&[2]",
+                "order": 1
+            },
+            {
+                "caption": "Élevé",
+                "unique_name": "[Dim_Prediction].[Risk Level].&[3]",
+                "order": 2
+            }
+        ]
+    },
+    "actual_label": {
+        "label": "Classe réelle",
+        "hierarchy": "[Dim_Prediction].[Actual Label]",
+        "level": "[Dim_Prediction].[Actual Label].[Actual Label]",
+        "members": [
+            {
+                "caption": "bad",
+                "unique_name": "[Dim_Prediction].[Actual Label].&[bad]",
+                "order": 0
+            },
+            {
+                "caption": "good",
+                "unique_name": "[Dim_Prediction].[Actual Label].&[good]",
+                "order": 1
+            }
+        ]
+    },
+    "predicted_label": {
+        "label": "Classe prédite",
+        "hierarchy": "[Dim_Prediction].[Predicted Label]",
+        "level": "[Dim_Prediction].[Predicted Label].[Predicted Label]",
+        "members": [
+            {
+                "caption": "bad",
+                "unique_name": "[Dim_Prediction].[Predicted Label].&[bad]",
+                "order": 0
+            },
+            {
+                "caption": "good",
+                "unique_name": "[Dim_Prediction].[Predicted Label].&[good]",
+                "order": 1
+            }
+        ]
+    },
+    "outcome": {
+        "label": "Résultat de la prédiction",
+        "hierarchy": "[Dim_Prediction].[Outcome]",
+        "level": "[Dim_Prediction].[Outcome].[Outcome]",
+        "members": [
+            {
+                "caption": "FN",
+                "unique_name": "[Dim_Prediction].[Outcome].&[FN]",
+                "order": 0
+            },
+            {
+                "caption": "FP",
+                "unique_name": "[Dim_Prediction].[Outcome].&[FP]",
+                "order": 1
+            },
+            {
+                "caption": "TN",
+                "unique_name": "[Dim_Prediction].[Outcome].&[TN]",
+                "order": 2
+            },
+            {
+                "caption": "TP",
+                "unique_name": "[Dim_Prediction].[Outcome].&[TP]",
+                "order": 3
+            }
+        ]
+    },
+    "dataset_split": {
+        "label": "Partition des données",
+        "hierarchy": "[Dim_Prediction].[Dataset Split]",
+        "level": "[Dim_Prediction].[Dataset Split].[Dataset Split]",
+        "members": [
+            {
+                "caption": "test",
+                "unique_name": "[Dim_Prediction].[Dataset Split].&[test]",
+                "order": 0
+            },
+            {
+                "caption": "train",
+                "unique_name": "[Dim_Prediction].[Dataset Split].&[train]",
+                "order": 1
+            }
+        ]
+    }
+}

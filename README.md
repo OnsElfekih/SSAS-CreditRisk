@@ -1,4 +1,4 @@
-﻿# SSAS Credit Risk Analysis
+# SSAS Credit Risk Analysis
 
 ## Authors
 
@@ -17,6 +17,58 @@ SQL architectures.
 
 The project does not aim to retrain or improve the
 machine learning model.
+
+## Interactive Visualization
+
+**CreditRisk Analytics**
+
+[Open the public application](https://creditrisk-analytics-713179526225.europe-west1.run.app)
+
+The Streamlit application provides six interactive pages:
+
+- Credit risk overview.
+- Multidimensional risk analysis.
+- OLAP explorer with Slice, Dice, Drill-down, Roll-up and Pivot.
+- Machine learning model evaluation.
+- SQL Server and SSAS performance comparison.
+- Project architecture and contributions.
+
+### Application versions
+
+| Feature | Native version | Public version |
+|---|---|---|
+| Git branch | main | cloud-deployment |
+| Data source | Live SSAS cube | SSAS snapshot |
+| Analytical engine | SSAS / MDX | Python / Pandas |
+| ADOMD.NET required | Yes | No |
+| Hosting | Local Windows environment | Google Cloud Run |
+
+The public application uses a snapshot exported from the original SSAS cube. It does not execute live MDX queries.
+
+The snapshot contains 1,000 observations, 39 columns,
+17 OLAP attributes and metadata for three hierarchies.
+
+The snapshot engine supports 12 base measures and
+10 calculated measures.
+
+### Validation
+
+- 39/39 standalone snapshot tests passed.
+- 12/12 direct SSAS versus snapshot parity test groups passed.
+- 9/9 public application functional checks passed.
+- Access with the local computer powered off was verified.
+
+The performance benchmark displayed in the application
+uses the original SQL Server and SSAS experimental
+results, not Cloud Run execution times.
+
+See the [visualization documentation](visualization/README.md)
+for installation, testing, snapshot extraction and
+deployment instructions.
+
+The public service is subject to Google Cloud availability
+and billing conditions.
+
 
 ## Architecture
 
@@ -189,6 +241,18 @@ outperform the transactional database.
 
     docs/
         Database restoration and reproduction guide
+
+    visualization/
+        Streamlit application
+        SSAS snapshot and metadata
+        Analytical services and validation tests
+
+    Dockerfile
+        Public application container
+
+    .dockerignore
+        Docker build context exclusions
+
 
 ## Requirements
 

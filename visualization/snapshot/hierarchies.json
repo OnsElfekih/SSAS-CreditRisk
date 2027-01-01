@@ -1,0 +1,895 @@
+{
+    "age": {
+        "label": "Hiérarchie des âges",
+        "mdx": "[Dim_Client].[Hiérarchie Age]",
+        "member_count": 61,
+        "relation_count": 60,
+        "levels": [
+            {
+                "level_index": 0,
+                "label": "Tous les clients",
+                "mdx": "[Dim_Client].[Hiérarchie Age].[(All)]",
+                "snapshot_column": null,
+                "members": [
+                    {
+                        "caption": "Tous les clients",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].DefaultMember",
+                        "order": 0,
+                        "credit_count": 1000,
+                        "parent": null,
+                        "children": [
+                            "[Dim_Client].[Hiérarchie Age].[Age Group].&[<25]",
+                            "[Dim_Client].[Hiérarchie Age].[Age Group].&[>=25]"
+                        ]
+                    }
+                ]
+            },
+            {
+                "level_index": 1,
+                "label": "Groupe d'âge",
+                "mdx": "[Dim_Client].[Hiérarchie Age].[Age Group]",
+                "snapshot_column": "age_group",
+                "members": [
+                    {
+                        "caption": "<25",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age Group].&[<25]",
+                        "order": 0,
+                        "credit_count": 149,
+                        "parent": "[Dim_Client].[Hiérarchie Age].DefaultMember",
+                        "children": [
+                            "[Dim_Client].[Hiérarchie Age].[Age Band].&[1]"
+                        ]
+                    },
+                    {
+                        "caption": ">=25",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age Group].&[>=25]",
+                        "order": 1,
+                        "credit_count": 851,
+                        "parent": "[Dim_Client].[Hiérarchie Age].DefaultMember",
+                        "children": [
+                            "[Dim_Client].[Hiérarchie Age].[Age Band].&[2]",
+                            "[Dim_Client].[Hiérarchie Age].[Age Band].&[3]",
+                            "[Dim_Client].[Hiérarchie Age].[Age Band].&[4]",
+                            "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]"
+                        ]
+                    }
+                ]
+            },
+            {
+                "level_index": 2,
+                "label": "Tranche d'âge",
+                "mdx": "[Dim_Client].[Hiérarchie Age].[Age Band]",
+                "snapshot_column": "age",
+                "members": [
+                    {
+                        "caption": "19-24",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age Band].&[1]",
+                        "order": 0,
+                        "credit_count": 149,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Group].&[<25]",
+                        "children": [
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[19]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[20]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[21]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[22]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[23]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[24]"
+                        ]
+                    },
+                    {
+                        "caption": "25-34",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age Band].&[2]",
+                        "order": 1,
+                        "credit_count": 399,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Group].&[>=25]",
+                        "children": [
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[25]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[26]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[27]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[28]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[29]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[30]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[31]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[32]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[33]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[34]"
+                        ]
+                    },
+                    {
+                        "caption": "35-44",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age Band].&[3]",
+                        "order": 2,
+                        "credit_count": 251,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Group].&[>=25]",
+                        "children": [
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[35]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[36]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[37]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[38]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[39]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[40]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[41]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[42]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[43]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[44]"
+                        ]
+                    },
+                    {
+                        "caption": "45-54",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age Band].&[4]",
+                        "order": 3,
+                        "credit_count": 122,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Group].&[>=25]",
+                        "children": [
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[45]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[46]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[47]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[48]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[49]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[50]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[51]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[52]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[53]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[54]"
+                        ]
+                    },
+                    {
+                        "caption": "55+",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]",
+                        "order": 4,
+                        "credit_count": 79,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Group].&[>=25]",
+                        "children": [
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[55]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[56]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[57]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[58]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[59]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[60]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[61]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[62]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[63]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[64]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[65]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[66]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[67]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[68]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[70]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[74]",
+                            "[Dim_Client].[Hiérarchie Age].[Age].&[75]"
+                        ]
+                    }
+                ]
+            },
+            {
+                "level_index": 3,
+                "label": "Âge exact",
+                "mdx": "[Dim_Client].[Hiérarchie Age].[Age]",
+                "snapshot_column": "age_exact",
+                "members": [
+                    {
+                        "caption": "19",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[19]",
+                        "order": 0,
+                        "credit_count": 2,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[1]",
+                        "children": []
+                    },
+                    {
+                        "caption": "20",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[20]",
+                        "order": 1,
+                        "credit_count": 14,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[1]",
+                        "children": []
+                    },
+                    {
+                        "caption": "21",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[21]",
+                        "order": 2,
+                        "credit_count": 14,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[1]",
+                        "children": []
+                    },
+                    {
+                        "caption": "22",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[22]",
+                        "order": 3,
+                        "credit_count": 27,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[1]",
+                        "children": []
+                    },
+                    {
+                        "caption": "23",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[23]",
+                        "order": 4,
+                        "credit_count": 48,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[1]",
+                        "children": []
+                    },
+                    {
+                        "caption": "24",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[24]",
+                        "order": 5,
+                        "credit_count": 44,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[1]",
+                        "children": []
+                    },
+                    {
+                        "caption": "25",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[25]",
+                        "order": 6,
+                        "credit_count": 41,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[2]",
+                        "children": []
+                    },
+                    {
+                        "caption": "26",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[26]",
+                        "order": 7,
+                        "credit_count": 50,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[2]",
+                        "children": []
+                    },
+                    {
+                        "caption": "27",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[27]",
+                        "order": 8,
+                        "credit_count": 51,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[2]",
+                        "children": []
+                    },
+                    {
+                        "caption": "28",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[28]",
+                        "order": 9,
+                        "credit_count": 43,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[2]",
+                        "children": []
+                    },
+                    {
+                        "caption": "29",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[29]",
+                        "order": 10,
+                        "credit_count": 37,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[2]",
+                        "children": []
+                    },
+                    {
+                        "caption": "30",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[30]",
+                        "order": 11,
+                        "credit_count": 40,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[2]",
+                        "children": []
+                    },
+                    {
+                        "caption": "31",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[31]",
+                        "order": 12,
+                        "credit_count": 38,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[2]",
+                        "children": []
+                    },
+                    {
+                        "caption": "32",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[32]",
+                        "order": 13,
+                        "credit_count": 34,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[2]",
+                        "children": []
+                    },
+                    {
+                        "caption": "33",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[33]",
+                        "order": 14,
+                        "credit_count": 33,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[2]",
+                        "children": []
+                    },
+                    {
+                        "caption": "34",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[34]",
+                        "order": 15,
+                        "credit_count": 32,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[2]",
+                        "children": []
+                    },
+                    {
+                        "caption": "35",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[35]",
+                        "order": 16,
+                        "credit_count": 40,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[3]",
+                        "children": []
+                    },
+                    {
+                        "caption": "36",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[36]",
+                        "order": 17,
+                        "credit_count": 39,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[3]",
+                        "children": []
+                    },
+                    {
+                        "caption": "37",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[37]",
+                        "order": 18,
+                        "credit_count": 29,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[3]",
+                        "children": []
+                    },
+                    {
+                        "caption": "38",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[38]",
+                        "order": 19,
+                        "credit_count": 24,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[3]",
+                        "children": []
+                    },
+                    {
+                        "caption": "39",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[39]",
+                        "order": 20,
+                        "credit_count": 21,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[3]",
+                        "children": []
+                    },
+                    {
+                        "caption": "40",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[40]",
+                        "order": 21,
+                        "credit_count": 25,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[3]",
+                        "children": []
+                    },
+                    {
+                        "caption": "41",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[41]",
+                        "order": 22,
+                        "credit_count": 17,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[3]",
+                        "children": []
+                    },
+                    {
+                        "caption": "42",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[42]",
+                        "order": 23,
+                        "credit_count": 22,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[3]",
+                        "children": []
+                    },
+                    {
+                        "caption": "43",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[43]",
+                        "order": 24,
+                        "credit_count": 17,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[3]",
+                        "children": []
+                    },
+                    {
+                        "caption": "44",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[44]",
+                        "order": 25,
+                        "credit_count": 17,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[3]",
+                        "children": []
+                    },
+                    {
+                        "caption": "45",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[45]",
+                        "order": 26,
+                        "credit_count": 15,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[4]",
+                        "children": []
+                    },
+                    {
+                        "caption": "46",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[46]",
+                        "order": 27,
+                        "credit_count": 18,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[4]",
+                        "children": []
+                    },
+                    {
+                        "caption": "47",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[47]",
+                        "order": 28,
+                        "credit_count": 17,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[4]",
+                        "children": []
+                    },
+                    {
+                        "caption": "48",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[48]",
+                        "order": 29,
+                        "credit_count": 12,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[4]",
+                        "children": []
+                    },
+                    {
+                        "caption": "49",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[49]",
+                        "order": 30,
+                        "credit_count": 14,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[4]",
+                        "children": []
+                    },
+                    {
+                        "caption": "50",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[50]",
+                        "order": 31,
+                        "credit_count": 12,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[4]",
+                        "children": []
+                    },
+                    {
+                        "caption": "51",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[51]",
+                        "order": 32,
+                        "credit_count": 8,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[4]",
+                        "children": []
+                    },
+                    {
+                        "caption": "52",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[52]",
+                        "order": 33,
+                        "credit_count": 9,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[4]",
+                        "children": []
+                    },
+                    {
+                        "caption": "53",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[53]",
+                        "order": 34,
+                        "credit_count": 7,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[4]",
+                        "children": []
+                    },
+                    {
+                        "caption": "54",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[54]",
+                        "order": 35,
+                        "credit_count": 10,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[4]",
+                        "children": []
+                    },
+                    {
+                        "caption": "55",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[55]",
+                        "order": 36,
+                        "credit_count": 8,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]",
+                        "children": []
+                    },
+                    {
+                        "caption": "56",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[56]",
+                        "order": 37,
+                        "credit_count": 3,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]",
+                        "children": []
+                    },
+                    {
+                        "caption": "57",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[57]",
+                        "order": 38,
+                        "credit_count": 9,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]",
+                        "children": []
+                    },
+                    {
+                        "caption": "58",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[58]",
+                        "order": 39,
+                        "credit_count": 5,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]",
+                        "children": []
+                    },
+                    {
+                        "caption": "59",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[59]",
+                        "order": 40,
+                        "credit_count": 3,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]",
+                        "children": []
+                    },
+                    {
+                        "caption": "60",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[60]",
+                        "order": 41,
+                        "credit_count": 6,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]",
+                        "children": []
+                    },
+                    {
+                        "caption": "61",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[61]",
+                        "order": 42,
+                        "credit_count": 7,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]",
+                        "children": []
+                    },
+                    {
+                        "caption": "62",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[62]",
+                        "order": 43,
+                        "credit_count": 2,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]",
+                        "children": []
+                    },
+                    {
+                        "caption": "63",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[63]",
+                        "order": 44,
+                        "credit_count": 8,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]",
+                        "children": []
+                    },
+                    {
+                        "caption": "64",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[64]",
+                        "order": 45,
+                        "credit_count": 5,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]",
+                        "children": []
+                    },
+                    {
+                        "caption": "65",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[65]",
+                        "order": 46,
+                        "credit_count": 5,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]",
+                        "children": []
+                    },
+                    {
+                        "caption": "66",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[66]",
+                        "order": 47,
+                        "credit_count": 5,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]",
+                        "children": []
+                    },
+                    {
+                        "caption": "67",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[67]",
+                        "order": 48,
+                        "credit_count": 3,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]",
+                        "children": []
+                    },
+                    {
+                        "caption": "68",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[68]",
+                        "order": 49,
+                        "credit_count": 3,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]",
+                        "children": []
+                    },
+                    {
+                        "caption": "70",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[70]",
+                        "order": 50,
+                        "credit_count": 1,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]",
+                        "children": []
+                    },
+                    {
+                        "caption": "74",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[74]",
+                        "order": 51,
+                        "credit_count": 4,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]",
+                        "children": []
+                    },
+                    {
+                        "caption": "75",
+                        "unique_name": "[Dim_Client].[Hiérarchie Age].[Age].&[75]",
+                        "order": 52,
+                        "credit_count": 2,
+                        "parent": "[Dim_Client].[Hiérarchie Age].[Age Band].&[5]",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    },
+    "duration": {
+        "label": "Hiérarchie des durées",
+        "mdx": "[Dim_Credit].[Hiérarchie Durée]",
+        "member_count": 9,
+        "relation_count": 8,
+        "levels": [
+            {
+                "level_index": 0,
+                "label": "Toutes les durées",
+                "mdx": "[Dim_Credit].[Hiérarchie Durée].[(All)]",
+                "snapshot_column": null,
+                "members": [
+                    {
+                        "caption": "Toutes les durées",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Durée].DefaultMember",
+                        "order": 0,
+                        "credit_count": 1000,
+                        "parent": null,
+                        "children": [
+                            "[Dim_Credit].[Hiérarchie Durée].[Duration Group].&[1]",
+                            "[Dim_Credit].[Hiérarchie Durée].[Duration Group].&[2]",
+                            "[Dim_Credit].[Hiérarchie Durée].[Duration Group].&[3]"
+                        ]
+                    }
+                ]
+            },
+            {
+                "level_index": 1,
+                "label": "Groupe de durée",
+                "mdx": "[Dim_Credit].[Hiérarchie Durée].[Duration Group]",
+                "snapshot_column": "duration",
+                "members": [
+                    {
+                        "caption": "Court",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Durée].[Duration Group].&[1]",
+                        "order": 0,
+                        "credit_count": 359,
+                        "parent": "[Dim_Credit].[Hiérarchie Durée].DefaultMember",
+                        "children": [
+                            "[Dim_Credit].[Hiérarchie Durée].[Duration Band].&[1]"
+                        ]
+                    },
+                    {
+                        "caption": "Moyen",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Durée].[Duration Group].&[2]",
+                        "order": 1,
+                        "credit_count": 554,
+                        "parent": "[Dim_Credit].[Hiérarchie Durée].DefaultMember",
+                        "children": [
+                            "[Dim_Credit].[Hiérarchie Durée].[Duration Band].&[2]",
+                            "[Dim_Credit].[Hiérarchie Durée].[Duration Band].&[3]"
+                        ]
+                    },
+                    {
+                        "caption": "Long",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Durée].[Duration Group].&[3]",
+                        "order": 2,
+                        "credit_count": 87,
+                        "parent": "[Dim_Credit].[Hiérarchie Durée].DefaultMember",
+                        "children": [
+                            "[Dim_Credit].[Hiérarchie Durée].[Duration Band].&[4]",
+                            "[Dim_Credit].[Hiérarchie Durée].[Duration Band].&[5]"
+                        ]
+                    }
+                ]
+            },
+            {
+                "level_index": 2,
+                "label": "Tranche de durée",
+                "mdx": "[Dim_Credit].[Hiérarchie Durée].[Duration Band]",
+                "snapshot_column": "duration_band",
+                "members": [
+                    {
+                        "caption": "<=12",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Durée].[Duration Band].&[1]",
+                        "order": 0,
+                        "credit_count": 359,
+                        "parent": "[Dim_Credit].[Hiérarchie Durée].[Duration Group].&[1]",
+                        "children": []
+                    },
+                    {
+                        "caption": "13-24",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Durée].[Duration Band].&[2]",
+                        "order": 1,
+                        "credit_count": 411,
+                        "parent": "[Dim_Credit].[Hiérarchie Durée].[Duration Group].&[2]",
+                        "children": []
+                    },
+                    {
+                        "caption": "25-36",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Durée].[Duration Band].&[3]",
+                        "order": 2,
+                        "credit_count": 143,
+                        "parent": "[Dim_Credit].[Hiérarchie Durée].[Duration Group].&[2]",
+                        "children": []
+                    },
+                    {
+                        "caption": "37-48",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Durée].[Duration Band].&[4]",
+                        "order": 3,
+                        "credit_count": 71,
+                        "parent": "[Dim_Credit].[Hiérarchie Durée].[Duration Group].&[3]",
+                        "children": []
+                    },
+                    {
+                        "caption": ">48",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Durée].[Duration Band].&[5]",
+                        "order": 4,
+                        "credit_count": 16,
+                        "parent": "[Dim_Credit].[Hiérarchie Durée].[Duration Group].&[3]",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    },
+    "purpose": {
+        "label": "Hiérarchie des objets du crédit",
+        "mdx": "[Dim_Credit].[Hiérarchie Objet]",
+        "member_count": 16,
+        "relation_count": 15,
+        "levels": [
+            {
+                "level_index": 0,
+                "label": "Tous les objets",
+                "mdx": "[Dim_Credit].[Hiérarchie Objet].[(All)]",
+                "snapshot_column": null,
+                "members": [
+                    {
+                        "caption": "Tous les objets",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Objet].DefaultMember",
+                        "order": 0,
+                        "credit_count": 1000,
+                        "parent": null,
+                        "children": [
+                            "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Autre]",
+                            "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Équipement]",
+                            "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Formation]",
+                            "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Professionnel]",
+                            "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Véhicule]"
+                        ]
+                    }
+                ]
+            },
+            {
+                "level_index": 1,
+                "label": "Catégorie du crédit",
+                "mdx": "[Dim_Credit].[Hiérarchie Objet].[Purpose Category]",
+                "snapshot_column": "purpose",
+                "members": [
+                    {
+                        "caption": "Autre",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Autre]",
+                        "order": 0,
+                        "credit_count": 12,
+                        "parent": "[Dim_Credit].[Hiérarchie Objet].DefaultMember",
+                        "children": [
+                            "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[other]"
+                        ]
+                    },
+                    {
+                        "caption": "Équipement",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Équipement]",
+                        "order": 1,
+                        "credit_count": 495,
+                        "parent": "[Dim_Credit].[Hiérarchie Objet].DefaultMember",
+                        "children": [
+                            "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[domestic appliance]",
+                            "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[furniture/equipment]",
+                            "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[radio/tv]",
+                            "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[repairs]"
+                        ]
+                    },
+                    {
+                        "caption": "Formation",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Formation]",
+                        "order": 2,
+                        "credit_count": 59,
+                        "parent": "[Dim_Credit].[Hiérarchie Objet].DefaultMember",
+                        "children": [
+                            "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[education]",
+                            "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[retraining]"
+                        ]
+                    },
+                    {
+                        "caption": "Professionnel",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Professionnel]",
+                        "order": 3,
+                        "credit_count": 97,
+                        "parent": "[Dim_Credit].[Hiérarchie Objet].DefaultMember",
+                        "children": [
+                            "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[business]"
+                        ]
+                    },
+                    {
+                        "caption": "Véhicule",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Véhicule]",
+                        "order": 4,
+                        "credit_count": 337,
+                        "parent": "[Dim_Credit].[Hiérarchie Objet].DefaultMember",
+                        "children": [
+                            "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[new car]",
+                            "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[used car]"
+                        ]
+                    }
+                ]
+            },
+            {
+                "level_index": 2,
+                "label": "Objet du crédit",
+                "mdx": "[Dim_Credit].[Hiérarchie Objet].[Purpose]",
+                "snapshot_column": "purpose_detail",
+                "members": [
+                    {
+                        "caption": "other",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[other]",
+                        "order": 0,
+                        "credit_count": 12,
+                        "parent": "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Autre]",
+                        "children": []
+                    },
+                    {
+                        "caption": "domestic appliance",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[domestic appliance]",
+                        "order": 1,
+                        "credit_count": 12,
+                        "parent": "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Équipement]",
+                        "children": []
+                    },
+                    {
+                        "caption": "furniture/equipment",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[furniture/equipment]",
+                        "order": 2,
+                        "credit_count": 181,
+                        "parent": "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Équipement]",
+                        "children": []
+                    },
+                    {
+                        "caption": "radio/tv",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[radio/tv]",
+                        "order": 3,
+                        "credit_count": 280,
+                        "parent": "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Équipement]",
+                        "children": []
+                    },
+                    {
+                        "caption": "repairs",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[repairs]",
+                        "order": 4,
+                        "credit_count": 22,
+                        "parent": "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Équipement]",
+                        "children": []
+                    },
+                    {
+                        "caption": "education",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[education]",
+                        "order": 5,
+                        "credit_count": 50,
+                        "parent": "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Formation]",
+                        "children": []
+                    },
+                    {
+                        "caption": "retraining",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[retraining]",
+                        "order": 6,
+                        "credit_count": 9,
+                        "parent": "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Formation]",
+                        "children": []
+                    },
+                    {
+                        "caption": "business",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[business]",
+                        "order": 7,
+                        "credit_count": 97,
+                        "parent": "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Professionnel]",
+                        "children": []
+                    },
+                    {
+                        "caption": "new car",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[new car]",
+                        "order": 8,
+                        "credit_count": 234,
+                        "parent": "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Véhicule]",
+                        "children": []
+                    },
+                    {
+                        "caption": "used car",
+                        "unique_name": "[Dim_Credit].[Hiérarchie Objet].[Purpose].&[used car]",
+                        "order": 9,
+                        "credit_count": 103,
+                        "parent": "[Dim_Credit].[Hiérarchie Objet].[Purpose Category].&[Véhicule]",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+}

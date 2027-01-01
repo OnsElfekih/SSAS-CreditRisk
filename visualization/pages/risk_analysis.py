@@ -217,6 +217,6 @@ st.caption(
 )
 
 st.caption(
-    "Source : cube multidimensionnel SSAS — "
+    "Source : données extraites du cube multidimensionnel SSAS — "
     "CreditRisk_Cube"
 )

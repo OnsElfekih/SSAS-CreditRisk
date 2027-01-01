@@ -237,7 +237,7 @@ def render_free_analysis():
     # ==============================================
 
     with st.spinner(
-        "Interrogation du cube SSAS..."
+        "Analyse des données..."
     ):
 
         df = get_analysis_data(
@@ -378,7 +378,7 @@ def render_free_analysis():
 
     st.caption(
         "Les taux et les moyennes sont calculés "
-        "directement par SSAS. Les segments de "
+        "à partir des données exportées de SSAS. Les segments de "
         "faible effectif doivent être interprétés "
         "avec prudence."
     )
@@ -421,6 +421,6 @@ except Exception as error:
 st.divider()
 
 st.caption(
-    "Source : cube multidimensionnel SSAS "
+    "Source : données extraites du cube multidimensionnel SSAS "
     "— CreditRisk_Cube"
 )

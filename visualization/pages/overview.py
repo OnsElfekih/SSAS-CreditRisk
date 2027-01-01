@@ -38,7 +38,7 @@ except Exception as error:
 
 if df.empty:
     st.warning(
-        "Aucune donnée retournée par SSAS."
+        "Aucune donnée disponible."
     )
     st.stop()
 
@@ -140,6 +140,6 @@ st.caption(
 )
 
 st.caption(
-    "Source : cube multidimensionnel SSAS — "
+    "Source : données extraites du cube multidimensionnel SSAS — "
     "CreditRisk_Cube"
 )

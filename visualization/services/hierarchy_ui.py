@@ -209,7 +209,7 @@ def render_hierarchy_analysis():
     max_level = len(hierarchy["levels"]) - 1
 
     with st.spinner(
-        "Interrogation du cube SSAS..."
+        "Analyse des données..."
     ):
 
         if not path:
@@ -391,5 +391,5 @@ def render_hierarchy_analysis():
 
     st.caption(
         "Les agrégations et les mesures de chaque "
-        "niveau sont calculées directement par SSAS."
+        "niveau sont calculées à partir des données exportées de SSAS."
     )

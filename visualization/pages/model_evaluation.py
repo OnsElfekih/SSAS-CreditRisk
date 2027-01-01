@@ -40,7 +40,7 @@ st.title("Évaluation du modèle")
 st.caption(
     "Analyse des performances et des erreurs "
     "du modèle de prédiction du risque de crédit "
-    "à partir du cube SSAS."
+    "à partir des données extraites du cube SSAS."
 )
 
 st.divider()
@@ -63,7 +63,7 @@ except Exception as error:
 
     st.error(
         "Impossible de récupérer les résultats "
-        "d'évaluation depuis SSAS."
+        "d'évaluation depuis le Snapshot."
     )
 
     st.caption(str(error))
@@ -652,6 +652,6 @@ st.caption(
 st.divider()
 
 st.caption(
-    "Source : cube multidimensionnel SSAS — "
+    "Source : données extraites du cube multidimensionnel SSAS — "
     "CreditRisk_Cube | Modèle version 12 | Jeu de test"
 )

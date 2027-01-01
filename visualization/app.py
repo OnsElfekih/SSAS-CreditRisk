@@ -1,15 +1,12 @@
-
 import streamlit as st
 
-from config.settings import (
-    APP_NAME,
-    SSAS_SERVER,
-    SSAS_DATABASE,
-    SSAS_CUBE,
-)
+from config.settings import APP_NAME
 
-from services.ssas_connection import test_connection
-from services.data_loader import load_data
+from services.snapshot_service import (
+    get_snapshot_metadata,
+    load_snapshot_data,
+    clear_snapshot_cache,
+)
 
 
 st.set_page_config(
@@ -20,7 +17,9 @@ st.set_page_config(
 )
 
 
-# Identité de l'application
+# ==================================================
+# 1. Identite de l'application
+# ==================================================
 
 st.sidebar.title("CreditRisk Analytics")
 
@@ -31,7 +30,9 @@ st.sidebar.caption(
 st.sidebar.divider()
 
 
-# Définition des pages
+# ==================================================
+# 2. Definition des pages
+# ==================================================
 
 overview = st.Page(
     "pages/overview.py",
@@ -71,7 +72,9 @@ about = st.Page(
 )
 
 
-# Navigation
+# ==================================================
+# 3. Navigation
+# ==================================================
 
 navigation = st.navigation(
     {
@@ -91,49 +94,95 @@ navigation = st.navigation(
 )
 
 
-# Barre latérale commune
+# ==================================================
+# 4. Source des donnees
+# ==================================================
 
 st.sidebar.divider()
 
 st.sidebar.subheader("Source de données")
 
 st.sidebar.write(
-    "Mode : connexion directe à SSAS"
+    "SSAS multidimensionnel"
 )
 
-with st.sidebar.expander(
-    "Détails de la connexion"
-):
-    st.write(f"Serveur : {SSAS_SERVER}")
-    st.write(f"Base : {SSAS_DATABASE}")
-    st.write(f"Cube : {SSAS_CUBE}")
+st.sidebar.caption(
+    "Version publique — données exportées"
+)
 
+try:
+
+    metadata = get_snapshot_metadata()
+
+    snapshot = load_snapshot_data()
+
+    st.sidebar.success(
+        "Données disponibles"
+    )
+
+    with st.sidebar.expander(
+        "Détails de la source"
+    ):
+
+        st.write(
+            f"Base : {metadata['database']}"
+        )
+
+        st.write(
+            f"Cube : {metadata['cube']}"
+        )
+
+        st.write(
+            f"Nombre de crédits : {len(snapshot)}"
+        )
+
+        st.write(
+            f"Modèle : version "
+            f"{metadata['model_version']}"
+        )
+
+        st.write(
+            "Extraction : MDX DRILLTHROUGH"
+        )
+
+        st.caption(
+            f"Date d'export : "
+            f"{metadata['exported_at'][:10]}"
+        )
+
+except Exception as error:
+
+    st.sidebar.error(
+        "Données indisponibles"
+    )
+
+    st.error(
+        f"Impossible de charger les données : {error}"
+    )
+
+    st.stop()
+
+
+# ==================================================
+# 5. Rechargement des donnees
+# ==================================================
 
 if st.sidebar.button(
-    "Actualiser les données",
+    "Recharger les données",
     width="stretch",
     icon=":material/refresh:",
 ):
-    load_data.clear()
+
+    clear_snapshot_cache()
+
+    st.cache_data.clear()
+
     st.rerun()
 
 
-try:
-    connection_info = test_connection()
-
-    st.sidebar.success("SSAS connecté")
-
-    st.sidebar.caption(
-        f"Version : {connection_info['version']}"
-    )
-
-except Exception:
-    st.sidebar.error("SSAS indisponible")
-
-    st.sidebar.caption(
-        "Vérifiez le service SSAS local."
-    )
-
+# ==================================================
+# 6. Informations du projet
+# ==================================================
 
 st.sidebar.divider()
 
@@ -151,6 +200,8 @@ st.sidebar.markdown(
 )
 
 
-# Exécution de la page sélectionnée
+# ==================================================
+# 7. Execution de la page
+# ==================================================
 
 navigation.run()

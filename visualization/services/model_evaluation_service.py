@@ -1,108 +1,122 @@
-
-import pandas as pd
 import streamlit as st
 
 from config.olap_catalog import DIMENSIONS
 
 from queries.model_evaluation import (
     EVALUATION_MEASURES,
-    MODEL_EVALUATION_QUERY,
-    DATASET_SPLIT_QUERY,
-    build_segment_evaluation_query,
 )
 
-from services.ssas_connection import execute_mdx
+from services.snapshot_service import (
+    load_snapshot_data,
+    filter_snapshot,
+    aggregate_snapshot,
+)
+
+from services.snapshot_olap import (
+    sort_snapshot_segments,
+)
+
+
+MODEL_VERSION = 12
+
+MEASURE_KEYS = list(
+    EVALUATION_MEASURES.keys()
+)
 
 
 # ==================================================
-# 1. Normalisation des mesures
+# 1. Donnees du modele
 # ==================================================
 
-COLUMN_MAPPING = {
-    mdx_name: key
-    for key, mdx_name in EVALUATION_MEASURES.items()
-}
+def get_model_data(test_only=False):
 
+    filters = {
+        "model_version": [MODEL_VERSION]
+    }
 
-def prepare_evaluation_data(df):
+    if test_only:
 
-    result = df.rename(
-        columns=COLUMN_MAPPING
-    ).copy()
+        filters["dataset_split"] = ["test"]
 
-    for key in EVALUATION_MEASURES:
-
-        if key in result.columns:
-
-            result[key] = pd.to_numeric(
-                result[key],
-                errors="raise",
-            )
-
-    return result
+    return filter_snapshot(
+        load_snapshot_data(),
+        filters,
+    )
 
 
 # ==================================================
-# 2. Évaluation globale
+# 2. Evaluation globale
 # ==================================================
 
 @st.cache_data(ttl=300, show_spinner=False)
 def get_model_evaluation():
 
-    df = execute_mdx(
-        MODEL_EVALUATION_QUERY
-    )
+    df = get_model_data(test_only=True)
 
-    return prepare_evaluation_data(df)
+    return aggregate_snapshot(
+        df,
+        measure_keys=MEASURE_KEYS,
+    )
 
 
 # ==================================================
-# 3. Répartition Train / Test
+# 3. Repartition Train / Test
 # ==================================================
 
 @st.cache_data(ttl=300, show_spinner=False)
 def get_dataset_split():
 
-    df = execute_mdx(
-        DATASET_SPLIT_QUERY
+    df = get_model_data()
+
+    result = aggregate_snapshot(
+        df,
+        group_columns=["dataset_split"],
+        measure_keys=["credit_count"],
     )
 
-    caption_column = (
-        "[Dim_Prediction].[Dataset Split]"
-        ".[Dataset Split].[MEMBER_CAPTION]"
-    )
-
-    df = prepare_evaluation_data(df)
-
-    return df.rename(
-        columns={
-            caption_column: "dataset_split"
-        }
+    return sort_snapshot_segments(
+        result,
+        ["dataset_split"],
     )
 
 
 # ==================================================
-# 4. Évaluation par segment
+# 4. Evaluation par segment
 # ==================================================
 
 @st.cache_data(ttl=300, show_spinner=False)
 def get_segment_evaluation(dimension_key):
 
-    query = build_segment_evaluation_query(
-        dimension_key
+    if dimension_key not in DIMENSIONS:
+
+        raise ValueError("Attribut inconnu.")
+
+    dimension = DIMENSIONS[dimension_key]
+
+    if dimension["dimension"] == "Dim_Prediction":
+
+        raise ValueError(
+            "Selectionnez un attribut client, "
+            "credit ou profil financier."
+        )
+
+    df = get_model_data(test_only=True)
+
+    result = aggregate_snapshot(
+        df,
+        group_columns=[dimension_key],
+        measure_keys=MEASURE_KEYS,
     )
 
-    df = execute_mdx(query)
-
-    result = prepare_evaluation_data(df)
-
-    caption_column = (
-        DIMENSIONS[dimension_key]["level"]
-        + ".[MEMBER_CAPTION]"
+    result[dimension_key] = (
+        result[dimension_key].astype(str)
     )
 
-    return result.rename(
-        columns={
-            caption_column: "segment"
-        }
+    result = sort_snapshot_segments(
+        result,
+        [dimension_key],
     )
+
+    return result.rename(columns={
+        dimension_key: "segment"
+    })
