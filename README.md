@@ -247,3 +247,14 @@ measures, hierarchies and OLAP operations.
 The benchmark demonstrates the query performance
 benefits of SSAS for the tested analytical workload.
 
+## Scientific Article
+
+The article presents the proposed architecture,
+OLAP experiments, SQL Server and SSAS performance
+comparison, execution plan analysis, contributions
+and limitations.
+
+Authors: Ons ELFEKIH and Eya GUIZANI.
+
+[Read the scientific article (PDF)](docs/article/article_SSAS.pdf)
+
