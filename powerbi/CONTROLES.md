@@ -1,4 +1,4 @@
-﻿# Contrôles et validation du rapport Power BI
+# Contrôles et validation du rapport Power BI
 
 ## Fichiers
 
@@ -59,4 +59,3 @@ dans le dossier powerbi/ du depot local.
 
 La validation exhaustive de chaque mesure DAX et de chaque
 interaction visuelle reste distincte de ces tests d'ouverture.
-

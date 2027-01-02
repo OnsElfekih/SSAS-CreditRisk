@@ -1,4 +1,4 @@
-﻿# SSAS Credit Risk Analysis
+# SSAS Credit Risk Analysis
 
 ## Authors
 
@@ -311,5 +311,3 @@ and limitations.
 Authors: Ons ELFEKIH and Eya GUIZANI.
 
 [Read the scientific article (PDF)](docs/article/article_SSAS.pdf)
-
-
