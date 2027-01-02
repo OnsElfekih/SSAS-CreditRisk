@@ -1,0 +1,20 @@
+relationship 1f801b67-d377-243f-eb7d-63c983001044
+	fromColumn: Benchmark.Engine
+	toColumn: DimEngine.Engine
+
+relationship 3c0ebaae-0205-bee0-be6d-5989e43e4fed
+	fromColumn: LogicalReads.Engine
+	toColumn: DimEngine.Engine
+
+relationship 0d4eaf74-36e0-b664-05a7-a0d8a1788577
+	fromColumn: Benchmark.Volume
+	toColumn: DimVolume.Volume
+
+relationship b8305622-e5ea-b056-11eb-002ca944684e
+	fromColumn: LogicalReads.Volume
+	toColumn: DimVolume.Volume
+
+relationship 1761b21e-c375-0ef2-6db2-4aa76e874388
+	fromColumn: Benchmark.Cache
+	toColumn: DimCache.Cache
+

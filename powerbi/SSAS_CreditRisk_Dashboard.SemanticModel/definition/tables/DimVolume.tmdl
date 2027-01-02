@@ -1,0 +1,50 @@
+table DimVolume
+	lineageTag: 48f9d7b5-b82d-4142-8302-f7ec503e0bc9
+
+	column Volume
+		formatString: 0
+		lineageTag: d8fc8630-391c-45a6-9a80-16d523ac31b5
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Volume]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Volume_Label
+		lineageTag: 402bc566-6c15-4cdf-b5d9-f1ebd28beddc
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Volume_Label]
+		sortByColumn: Volume_Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Volume_Order
+		formatString: 0
+		lineageTag: e26ac59f-fab8-4339-bd50-7aaa82732566
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Volume_Order]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimVolume = calculated
+		mode: import
+		source = ```
+				
+				DATATABLE(
+				    "Volume", INTEGER,
+				    "Volume_Label", STRING,
+				    "Volume_Order", INTEGER,
+				    {
+				        {1000, "1K", 1},
+				        {10000, "10K", 2},
+				        {100000, "100K", 3},
+				        {1000000, "1M", 4}
+				    }
+				)
+				
+				```
+
+	annotation PBI_Id = 89a458d5a7c7454ab26cdea3517683c5
+

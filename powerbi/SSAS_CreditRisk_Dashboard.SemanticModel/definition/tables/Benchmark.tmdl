@@ -1,0 +1,180 @@
+table Benchmark
+	lineageTag: 6d9812c7-b46a-47fa-a468-25a108d3d0f7
+
+	column Experiment
+		dataType: string
+		lineageTag: 543dfdda-d8ea-455b-bfbb-341bffb73b0e
+		summarizeBy: none
+		sourceColumn: Experiment
+
+		annotation SummarizationSetBy = Automatic
+
+	column Engine
+		dataType: string
+		lineageTag: 332d806f-9cf3-4f16-8bd6-1de382d707c7
+		summarizeBy: none
+		sourceColumn: Engine
+
+		annotation SummarizationSetBy = Automatic
+
+	column Volume
+		dataType: int64
+		formatString: 0
+		lineageTag: 9265bcbf-e7e9-4b65-b5fd-6986a81a6baa
+		summarizeBy: none
+		sourceColumn: Volume
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cache
+		dataType: string
+		lineageTag: 71c3ea50-5b15-43ea-b0eb-88f6bff4399a
+		summarizeBy: none
+		sourceColumn: Cache
+
+		annotation SummarizationSetBy = Automatic
+
+	column Execution
+		dataType: int64
+		formatString: 0
+		lineageTag: 7ccb95b9-cf18-4a97-a9dc-d71a49733186
+		summarizeBy: sum
+		sourceColumn: Execution
+
+		annotation SummarizationSetBy = Automatic
+
+	column Position
+		dataType: int64
+		formatString: 0
+		lineageTag: c87444c5-e941-4090-a417-42fa62bf84d0
+		summarizeBy: sum
+		sourceColumn: Position
+
+		annotation SummarizationSetBy = Automatic
+
+	column Time_ms
+		dataType: double
+		lineageTag: 17e28a6b-849c-4981-a0b0-86ae1cf19eaf
+		summarizeBy: sum
+		sourceColumn: Time_ms
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Rows
+		dataType: int64
+		formatString: 0
+		lineageTag: 24c24bbd-468e-43a1-aa64-8398cf354c6d
+		summarizeBy: sum
+		sourceColumn: Rows
+
+		annotation SummarizationSetBy = Automatic
+
+	column Columns
+		dataType: int64
+		formatString: 0
+		lineageTag: 52b10a90-40f8-4fc3-8628-60eafa78f6e0
+		summarizeBy: sum
+		sourceColumn: Columns
+
+		annotation SummarizationSetBy = Automatic
+
+	column Volume_Label
+		dataType: string
+		lineageTag: 757b8408-44d7-40dc-af4f-77f51e849963
+		summarizeBy: none
+		sourceColumn: Volume_Label
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mesure_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: e6cd7680-bb13-451a-894f-42725110f58b
+		summarizeBy: count
+		sourceColumn: Mesure_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Benchmark = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(
+				        Binary.Decompress(Binary.FromText(Text.Combine({
+					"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"
+				}), BinaryEncoding.Base64), Compression.Deflate),
+				        [
+				            Delimiter = ",",
+				            Encoding = 65001,
+				            QuoteStyle = QuoteStyle.Csv
+				        ]
+				    ),
+				
+				    Promoted = Table.PromoteHeaders(
+				        Source,
+				        [PromoteAllScalars = true]
+				    ),
+				
+				    Types = Table.TransformColumnTypes(
+				        Promoted,
+				        {
+				            {"Experiment", type text},
+				            {"Engine", type text},
+				            {"Volume", Int64.Type},
+				            {"Cache", type text},
+				            {"Execution", Int64.Type},
+				            {"Position", Int64.Type},
+				            {"Time_ms", type number},
+				            {"Rows", Int64.Type},
+				            {"Columns", Int64.Type}
+				        },
+				        "fr-FR"
+				    ),
+				
+				    Labels = Table.ReplaceValue(
+				        Table.ReplaceValue(
+				            Types, "Warm", "Chaud",
+				            Replacer.ReplaceText, {"Cache"}
+				        ),
+				        "Cold", "Froid",
+				        Replacer.ReplaceText, {"Cache"}
+				    ),
+				
+				    EngineLabels = Table.ReplaceValue(
+				        Table.ReplaceValue(
+				            Labels, "OLTP", "SQL OLTP",
+				            Replacer.ReplaceText, {"Engine"}
+				        ),
+				        "DW", "SQL DW",
+				        Replacer.ReplaceText, {"Engine"}
+				    ),
+				
+				    AddVolumeLabel = Table.AddColumn(
+				        EngineLabels,
+				        "Volume_Label",
+				        each
+				            if [Volume] = 1000 then "1K"
+				            else if [Volume] = 10000 then "10K"
+				            else if [Volume] = 100000 then "100K"
+				            else "1M",
+				        type text
+				    ),
+				
+				    AddID = Table.AddIndexColumn(
+				        AddVolumeLabel,
+				        "Mesure_ID",
+				        1, 1, Int64.Type
+				    )
+				in
+				    AddID
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

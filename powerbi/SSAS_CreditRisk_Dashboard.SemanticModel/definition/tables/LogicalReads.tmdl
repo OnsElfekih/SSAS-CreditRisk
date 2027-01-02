@@ -1,0 +1,55 @@
+table LogicalReads
+	lineageTag: c8bb2ec4-e961-4628-b747-7d589c1aaae5
+
+	column Volume
+		dataType: int64
+		formatString: 0
+		lineageTag: 0d7611d7-2d09-481a-b44e-fd3be0b0cb2a
+		summarizeBy: none
+		sourceColumn: Volume
+
+		annotation SummarizationSetBy = Automatic
+
+	column Engine
+		dataType: string
+		lineageTag: 4a27d269-ec08-40f0-8f25-3fd4731663a9
+		summarizeBy: none
+		sourceColumn: Engine
+
+		annotation SummarizationSetBy = Automatic
+
+	column Logical_Reads
+		dataType: int64
+		formatString: 0
+		lineageTag: 6842d104-6826-4ad1-a56b-e96ee2bff126
+		summarizeBy: sum
+		sourceColumn: Logical_Reads
+
+		annotation SummarizationSetBy = Automatic
+
+	column Experiment
+		dataType: string
+		lineageTag: c2bf59b9-59ae-4b93-ab90-6addd4660a84
+		summarizeBy: none
+		sourceColumn: Experiment
+
+		annotation SummarizationSetBy = Automatic
+
+	partition LogicalReads = m
+		mode: import
+		source =
+				#table(type table [Volume=Int64.Type, Engine=text, Logical_Reads=Int64.Type, Experiment=text], {
+					{1000, "SQL OLTP", 37, "E02"},
+					{1000, "SQL DW", 56, "E02"},
+					{10000, "SQL OLTP", 311, "E02"},
+					{10000, "SQL DW", 508, "E02"},
+					{100000, "SQL OLTP", 3622, "E02"},
+					{100000, "SQL DW", 5261, "E02"},
+					{1000000, "SQL OLTP", 31744, "E02"},
+					{1000000, "SQL DW", 50681, "E02"}
+				})
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

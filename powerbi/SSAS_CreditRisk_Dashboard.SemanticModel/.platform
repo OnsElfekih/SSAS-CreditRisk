@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "SSAS_CreditRisk_Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "37a9f717-8a71-4f7e-83c6-a5a87a3a5bb2"
+  }
+}

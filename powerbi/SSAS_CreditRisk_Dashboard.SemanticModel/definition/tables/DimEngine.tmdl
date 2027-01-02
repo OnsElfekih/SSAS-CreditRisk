@@ -1,0 +1,37 @@
+table DimEngine
+	lineageTag: 32f1c58b-901e-4afc-9a93-450d20680894
+
+	column Engine
+		lineageTag: 9f955fc6-dd90-41ae-8643-ec21568a69e3
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Engine]
+		sortByColumn: Engine_Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Engine_Order
+		formatString: 0
+		lineageTag: 96ccda86-c3c6-414b-bbef-0ae53d8e5536
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Engine_Order]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimEngine = calculated
+		mode: import
+		source =
+				
+				DATATABLE(
+				    "Engine", STRING,
+				    "Engine_Order", INTEGER,
+				    {
+				        {"SQL OLTP", 1},
+				        {"SQL DW", 2},
+				        {"SSAS", 3}
+				    }
+				)
+
+	annotation PBI_Id = 6adf25645fe74639a3061b1b4214d150
+

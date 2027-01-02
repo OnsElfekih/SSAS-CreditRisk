@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "SSAS_CreditRisk_Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d9406760-2655-48cd-8253-1d05e105c636"
+  }
+}

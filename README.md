@@ -28,8 +28,7 @@ German Credit Dataset
     -> SSAS Multidimensional Cube
     -> MDX Analysis
 
-The project uses SQL scripts for data integration,
-without SSIS or Power BI.
+The project uses SQL scripts for data integration, without SSIS. Power BI is used as a separate analytical reporting layer and is not involved in the native SQL Server and SSAS benchmarks.
 
 ## Dataset and machine learning model
 
@@ -167,6 +166,52 @@ eight tested volume and cache combinations.
 The relational Data Warehouse does not consistently
 outperform the transactional database.
 
+## Power BI analytical dashboard
+
+An interactive Power BI Desktop report complements the
+SQL Server and SSAS multidimensional experiments.
+
+The report contains seven pages:
+
+1. Cover page
+2. Project overview
+3. SQL Server and SSAS analytical comparison
+4. Performance benchmark and scalability
+5. Cache, logical reads and execution plan analysis
+6. OLAP operations and multidimensional analysis
+7. Machine learning predictions and error analysis
+
+### Report components
+
+| Component | Description |
+|---|---|
+| Report pages | 7 |
+| Native visual and text elements | 111 |
+| Semantic model tables | 7 |
+| DAX measures | 88 |
+| Model relationships | 5 |
+| Benchmark observations | 480 |
+| Credit risk predictions | 1,000 |
+
+### Access the report
+
+- [Power BI report (.pbix)](powerbi/SSAS_CreditRisk_Dashboard.pbix)
+- [Power BI project (.pbip)](powerbi/SSAS_CreditRisk_Dashboard.pbip)
+- [Opening instructions](powerbi/README.md)
+- [Validation and quality checks](powerbi/CONTROLES.md)
+
+The PBIX file includes the imported data and can be opened
+directly in Power BI Desktop.
+
+The PBIP project supports Git version control through
+PBIR report definitions and a TMDL semantic model.
+An initial refresh is required when the local cache is absent.
+
+The dashboard uses an embedded Import model to reproduce
+and explore historical experimental results. It is not a
+live connection to the SSAS multidimensional cube and does
+not constitute a new performance benchmark.
+
 ## Repository structure
 
     data/
@@ -189,6 +234,15 @@ outperform the transactional database.
 
     docs/
         Database restoration and reproduction guide
+
+    visualization/
+        Interactive Streamlit analytical dashboard
+
+    powerbi/
+        Editable Power BI report (PBIX and PBIP)
+        PBIR report definitions
+        TMDL semantic model
+        Validation documentation and reference statistics
 
 ## Requirements
 
@@ -257,4 +311,5 @@ and limitations.
 Authors: Ons ELFEKIH and Eya GUIZANI.
 
 [Read the scientific article (PDF)](docs/article/article_SSAS.pdf)
+
 

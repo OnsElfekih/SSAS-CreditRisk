@@ -1,0 +1,38 @@
+table DimCache
+	lineageTag: 127cf32d-794e-4df7-9f61-262c19f5d889
+
+	column Cache
+		lineageTag: 71e62ffa-3e8d-47eb-9d74-36ee18840b67
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Cache]
+		sortByColumn: Cache_Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cache_Order
+		formatString: 0
+		lineageTag: 99a89cb5-2ef1-410a-b565-2ed87d3c0bce
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Cache_Order]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimCache = calculated
+		mode: import
+		source = ```
+				
+				DATATABLE(
+				    "Cache", STRING,
+				    "Cache_Order", INTEGER,
+				    {
+				        {"Froid", 1},
+				        {"Chaud", 2}
+				    }
+				)
+				
+				```
+
+	annotation PBI_Id = 077d3a1fac5f41f9b3287dc9da894646
+
